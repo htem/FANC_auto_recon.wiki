@@ -1,5 +1,5 @@
 ## Table of Contents
 
 - [[Joining the community]]
-- [[FANC Reconstruction Community Information Home Page]]
+- [[Getting started in the FANC community]]
 - [[Publications that include FANC data]]
