@@ -1,0 +1,32 @@
+This page contains information for the community of labs that are collaborating to proofread the FANC connectome.
+
+### Community managed by
+- Jasper Phelps: jasper.s.phelps@gmail.com / [Website](https://linktr.ee/jasperphelps) / [GitHub](https://github.com/jasper-tms)
+- Wei-Chung Allen Lee: wei-chung_lee@hms.harvard.edu / [Website](https://lee.hms.harvard.edu/) / [GitHub](https://github.com/htem)
+
+## Onboarding new members
+- Wei/Jasper will invite you to [fanc-reconstruction.slack.com](https://fanc-reconstruction.slack.com/).
+- Please have your Slack display name include which lab you’re in, e.g. “Jasper Phelps (Ramdya Lab)”. To do this, click on your own name while in Slack, then press “edit profile” add “([lab name])” to your “Display name”.
+- [Join all the channels](https://fanc-reconstruction.slack.com/archives/CLDH21J4U/p1611457564003100).
+- Make sure your information is in the [FANC contact sheet](https://fanc-reconstruction.slack.com/archives/CLDH21J4U/p1563207811001500).
+
+## Community guidelines
+- TODO link to a new page
+
+## Learning to use Neuroglancer to proofread the connectome
+- Go through the [FlyWire training materials](https://docs.google.com/document/d/1ItdRpMybhx1ebjI41TQZDFIymfruk_GiZu4ztP6f3OM).
+- Here's a handy [Neuroglancer commands cheatsheet](https://docs.google.com/document/d/1tjy6axXvxVcfvrYiBbJsLTSx1Y3rTGI_HcXKETIqyiM/edit).
+- Practice proofreading for at least an hour using the sandbox, a for-practice-only version of the FANC automated reconstruction: [Sandbox link](https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/4801277405954048).
+
+## Gaining access to the real dataset
+- Read the [Community Guidelines](#Community-guidelines).
+- Put a thumbs up on [this Slack post](https://app.slack.com/client/TL2K4CVFD/C01RZP5JH9C/thread/C01RZP5JH9C-1617404290.005300) (screenshot below) to indicate you have read and agree to the community guidelines.
+
+  <img width="480" src="https://user-images.githubusercontent.com/23616964/208266957-dff63781-76d7-4292-8881-041052a39b73.png">
+- If you have done work in FlyWire/FAFB prior to November 2022 and so you’ve taken and passed FlyWire’s proofreading test, add your email to [this Slack thread](https://app.slack.com/client/TL2K4CVFD/C01RZP5JH9C/thread/C01RZP5JH9C-1616523441.004400).
+
+  <img width="480" src="https://user-images.githubusercontent.com/23616964/208267059-ea6f4b02-935d-42ec-a4cd-2d7ae8a87bbc.png">
+- If you have completed the FlyWire training materials and now need us to administer a proofreading test (because you aren't working in FlyWire or you started in FlyWire November 2022 or later), add your email to [this Slack thread](https://app.slack.com/client/TL2K4CVFD/C01RZP5JH9C/thread/C01RZP5JH9C-1616523720.007000) and a community manager will DM you on Slack to set up a time.
+
+  <img width="480" src="https://user-images.githubusercontent.com/23616964/208267129-12169a47-2d79-4926-b371-3eda85e37bcc.png">
+- Once you've completed these steps, a community manager will grant you access. The neuroglancer link for accessing the collaborative proofreading project can be found in [the first post in the #proofreading-access channel](https://fanc-reconstruction.slack.com/archives/C01RZP5JH9C/p1616522511001900).
