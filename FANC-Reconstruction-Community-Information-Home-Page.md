@@ -10,8 +10,8 @@ This page contains information for the community of labs that are collaborating 
 - [Join all the channels](https://fanc-reconstruction.slack.com/archives/CLDH21J4U/p1611457564003100).
 - Make sure your information is in the [FANC contact sheet](https://fanc-reconstruction.slack.com/archives/CLDH21J4U/p1563207811001500).
 
-## Community guidelines
-- TODO link to a new page
+## Code of Conduct
+- Read the [[Community Code of Conduct]].
 
 ## Learning to use Neuroglancer to proofread the connectome
 - Go through the [FlyWire training materials](https://docs.google.com/document/d/1ItdRpMybhx1ebjI41TQZDFIymfruk_GiZu4ztP6f3OM).
@@ -19,8 +19,8 @@ This page contains information for the community of labs that are collaborating 
 - Practice proofreading for at least an hour using the sandbox, a for-practice-only version of the FANC automated reconstruction: [Sandbox link](https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/4801277405954048).
 
 ## Gaining access to the real dataset
-- Read the [Community Guidelines](#Community-guidelines).
-- Put a thumbs up on [this Slack post](https://app.slack.com/client/TL2K4CVFD/C01RZP5JH9C/thread/C01RZP5JH9C-1617404290.005300) (screenshot below) to indicate you have read and agree to the community guidelines.
+- Be sure you have read the [[Community Code of Conduct]].
+- Put a thumbs up on [this Slack post](https://app.slack.com/client/TL2K4CVFD/C01RZP5JH9C/thread/C01RZP5JH9C-1617404290.005300) (screenshot below) to indicate you have read and agree to follow the Code of Conduct.
 
   <img width="480" src="https://user-images.githubusercontent.com/23616964/208266957-dff63781-76d7-4292-8881-041052a39b73.png">
 - If you have done work in FlyWire/FAFB prior to November 2022 and so you’ve taken and passed FlyWire’s proofreading test, add your email to [this Slack thread](https://app.slack.com/client/TL2K4CVFD/C01RZP5JH9C/thread/C01RZP5JH9C-1616523441.004400).
