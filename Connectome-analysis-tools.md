@@ -1,7 +1,7 @@
 ### Most user-friendly method: [braincircuits.io](http://braincircuits.io/)
 - Developed by Stephan Gerhard ([@unidesigner](https://github.com/unidesigner))
 - Log in and select the FANC app to get a variety of widgets that allow you to query the FANC connectome.
-- Other list of connectomics-related software packages: [braincircuits.io/tools](http://braincircuits.io/tools)
+
 ### Most flexible method: Programmatic access
 - Most data access is done through [CAVEclient](https://github.com/seung-lab/CAVEclient). They provide a few tutorials:
   - [CAVEclientExamples.ipynb](https://github.com/seung-lab/CAVEclient/blob/master/CAVEclientExamples.ipynb)
