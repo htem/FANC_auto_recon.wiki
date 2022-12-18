@@ -1,9 +1,5 @@
 This page contains information for the community of labs that are collaborating to proofread the FANC connectome.
 
-### Community managed by
-- Jasper Phelps: jasper.s.phelps@gmail.com / [Website](https://linktr.ee/jasperphelps) / [GitHub](https://github.com/jasper-tms)
-- Wei-Chung Allen Lee: wei-chung_lee@hms.harvard.edu / [Website](https://lee.hms.harvard.edu/) / [GitHub](https://github.com/htem)
-
 ## Onboarding new members
 - Wei/Jasper will invite you to [fanc-reconstruction.slack.com](https://fanc-reconstruction.slack.com/).
 - Please have your Slack display name include which lab you’re in, e.g. “Jasper Phelps (Ramdya Lab)”. To do this, click on your own name while in Slack, then press “edit profile” add “([lab name])” to your “Display name”.
