@@ -3,9 +3,9 @@ When the FANC community was formed in early 2019, community members worked to ma
 
 _Some sections of this document were derived and adapted from the FAFB tracing community guidelines written by Davi Bock, Marta Costa, Greg Jefferis, and Michael Reiser._
 
-## General philosophy and standards
 
-Our goal is to synergize a community to collaboratively annotate, trace, and analyze an EM connectomic dataset of the adult female Drosophila VNC. An overarching aim is to maintain a productive and collegial community. In large part, we expect to follow the model spawned by Albert Cardona and Davi Bock and colleagues for the larval and female adult fly brain (FAFB) tracing communities.
+## General philosophy and standards
+Our goal is to bring together interested labs to collaboratively produce and analyze the connectome of an adult female Drosophila VNC. An overarching aim is to maintain a productive and collegial community. In large part, we expect to follow the model spawned by Albert Cardona and Davi Bock and colleagues for the larval and female adult fly brain (FAFB) tracing communities.
 
 Performing work in either CATMAID or Neuroglancer is like working with open lab notebooks. Your work is immediately visible to others, and work done by others is immediately visible to you and should be considered unpublished work of your colleagues that has been shared with you. To avoid misunderstandings, we ask that everyone in the FANC community agree to the following:
 
@@ -13,15 +13,18 @@ Performing work in either CATMAID or Neuroglancer is like working with open lab 
 
 We use Slack for communication within the community: http://fanc-reconstruction.slack.com/ Everyone actively working with FANC data must sign onto this Slack workspace regularly and check for messages relevant to them. Please ensure you have notifications configured so that you are alerted if you are tagged in a post or receive a direct message.
 
-# Code of conduct for manual tracing through CATMAID
 
-Community members may trace neurons and synapses in FANC using a CATMAID server hosted by the Lee lab. We follow a workflow pioneered by Albert Cardona and collaborators in the first instar larva TEM volume (see [Ohyama, Schneider-Mizell et al. 2015 _Nature_](https://www.nature.com/articles/nature14297) and [Schneider-Mizell, Gerhard et al. 2016 _eLife_](https://elifesciences.org/articles/12059)) and in large part adopted by Davi Bock and the FAFB community ([Zheng, Lauritzen et al. 2018 _Cell_](https://www.cell.com/cell/fulltext/S0092-8674(18)30787-6)). For FANC, we are in large part adopting the FAFB community guidelines.
+
+# Code of conduct for manual tracing through CATMAID
+Community members may trace neurons and synapses in FANC using a CATMAID server hosted by the Lee lab. We follow a workflow pioneered by Albert Cardona and collaborators in the first instar larva TEM volume (see [Ohyama, Schneider-Mizell et al. 2015 _Nature_](https://www.nature.com/articles/nature14297) and [Schneider-Mizell, Gerhard et al. 2016 _eLife_](https://elifesciences.org/articles/12059)) and in large part adopted by Davi Bock and the FAFB community ([Zheng, Lauritzen et al. 2018 _Cell_](https://www.cell.com/cell/fulltext/S0092-8674(18)30787-6)). For tracing in FANC, we are in large part mirroring what has been done for FAFB.
+
 
 ### Logistics
 - Lab heads or project leads should ensure new tracers read and agree to these guidelines.
 - Contact Wei-Chung Lee to have new CATMAID accounts created.
 - Lab heads or project leads should add the new person to the contact sheet and to Slack.
 - The Slack channel #catmaid-edits should be used by anyone who would like to edit (merge to, correct, add/remove synapses), or continue tracing a neuron that has been worked on by another lab. A request to the person that has traced that neuron (most significant contribution), or the lab head or project lead, can be done there.
+
 
 ### Data ownership
 We are adopting the following guidelines from the FAFB community for tracing and derived data ownership:
@@ -43,6 +46,7 @@ We trust community members to exercise good judgment based on context, and conta
 - We will require that all publications arising from work in this common tracing environment release the relevant skeletons as swc files with the publication. The connectivity information for these skeletons (synapse location only, or including partners) should also be released if it supports the published results. If not, it can be held back if there is ongoing work that depends on it, and a publication that includes this data is planned. 
 - Publications must conform to the spirit of the tracing guidelines given above. In case of doubt, please consult possible stakeholders. In particular, permission from data ‘owners’ must be obtained before showing images of their tracing work in any venue.
 
+
 ### Bulk analyses/snapshots of communal tracing
 Your tracing efforts may be used to provide ground truth data for training and/or measuring the performance of automated segmentation pipelines. Metrics resulting from these analyses may be published, but your reconstructions will not be, without your permission. Similarly, your work may be visualized and rendered for purposes of making snapshots of the collective community efforts. On a regular basis, snapshots of the collective community efforts (visualizations including movies and metrics of overall reconstruction progress) will be made available to the community for use in talks, grant applications, etc. These images may be used in reviews or overviews of the community tracing effort, but are not intended for use in publications describing or analyzing a given circuit of interest.
 
@@ -53,8 +57,12 @@ To be clear, any use of your work to analyze circuit structure, connectomics, et
 If a lab has ceased to use the FANC CATMAID server in a substantial way, we request that the lab notify us so that all relevant accounts can be deactivated. We may also reach out proactively to wind down these accounts as well. Skeleton reconstructions of neurons can be exported as swc files and taken prior to account deactivation. The use of such files would be subject to the code of conduct described above (i.e. if others have worked on those neurons, they need to be consulted and treated as collaborators).
 
 
+
 # Code of conduct for proofreading through Neuroglancer
+_This section written by Jasper Phelps and Brandon Mark with approval from John Tuthill and Wei-Chung Allen Lee_.
+
 During 2020 and early 2021, we (Zetta AI and the Lee and Tuthill labs) worked to produce an automated segmentation of all the neurons in FANC. Zetta AI, in collaboration with members of the Seung lab and Allen Institute, built a Neuroglancer-based user interface for proofreading the segmentation, very similar to [FlyWire](https://flywire.ai/) but for FANC. We invited the FANC community to start proofreading the automated reconstructions in March 2021. Proofreading automated reconstructions is much faster than manually tracing neurons, and with this speed-up, community members will be able to reconstruct more neurons and larger circuits. **This increases the likelihood that different labs’ interests will overlap, necessitating updated policies and more frequent communication between labs**.
+
 
 ### Publication policy (before December 2022)
 We are preparing a manuscript reporting the automated neuron segmentation, automated synaptic link predictions, and examples of some discoveries enabled by these data. Our goal was to have a preprint of our manuscript posted to bioRxiv by the end of 2021, and we originally set a publication embargo for other members of the community for Jan 1, 2022, but this date has now passed for a number of reasons, particularly the pandemic. Labs in the community may submit manuscripts that use the automated reconstructions to preprint servers or journals, subject to the following requests about granting authorship to individuals in the community whose work may have benefited your project:
@@ -63,13 +71,16 @@ We are preparing a manuscript reporting the automated neuron segmentation, autom
 
 Once our manuscript has been posted to bioRxiv (target date of Sept 1, 2022), these guidelines will be updated to request that you cite our manuscript instead of adding some of the individuals listed above to your author list.
 
+
 ### Overall proofreading approach
 We expect that most labs will want to first dive into reconstructing circuits of interest in order to answer specific questions relevant to their lab’s work (e.g. the goals listed in the proposal that labs submitted when they joined this community). We encourage and support these kinds of targeted efforts. Along the way, we also encourage everyone to correct obvious segmentation errors in neurons’ backbones that they see as they work. Such corrections often take just a few seconds each, and they will benefit the whole community and the eventual effort to proofread the backbone of every neuron.
 
 After completing their initial proofreading projects, some labs may be interested in contributing to a more comprehensive/unbiased proofreading effort where we collaboratively attempt to correct every error that affects any neuron’s backbone morphology. Such a project would allow us to produce a draft of the whole female VNC connectome and to publish this as a resource, similar to the Janelia hemibrain. Labs that think they would be interested in dedicating proofreading time toward this type of centralized and comprehensive effort, which would merit authorship on a publication reporting the draft connectome, should contact Wei. Our decision of when to organize and launch a centralized effort depends strongly on how big of a team is interested in being involved.
 
+
 ### Identifying neurons of interest through exploratory proofreading
 Groups who have already been tracing in CATMAID will likely already know where their neurons of interest are in FANC. For other groups, you will want to look around in the automated segmentation in hopes that you can find your neuron(s) of interest by eye without needing to do any proofreading. However, in order to find your neuron(s) of interest it’s likely that you will need to do some number of merge and split operations to proofread some neuronal backbones. We refer to this as the exploratory proofreading phase. Some of your exploratory proofreading will end up enabling your formal proofreading projects (see next section), but some will not, and instead they may eventually enable projects by other groups. You should not expect that the time invested in exploratory proofreading efforts will lead to authorship on another lab’s paper, even if a lab ends up doing a project that benefits from the exploratory proofreading you did. Doing exploratory proofreading is simply part of working in a collaborative reconstruction community. Keep in mind that other groups’ exploratory proofreading may benefit you in the same way that your exploratory proofreading may benefit them.
+
 
 ### Starting and finishing formal proofreading projects to ensure data ownership
 Once you identify your neuron(s) of interest, you must post on the #proofreading-projects channel of [fanc-reconstruction.slack.com](http://fanc-reconstruction.slack.com/) to describe generally why you are interested in this neuron and what kind of data you think you might want to include in a paper. Here are two examples of what we imagine these posts might look like:
@@ -85,6 +96,7 @@ We discourage individual people from simultaneously undertaking multiple formal 
 
 Posts on #proofreading-projects will serve as important records of what proofreading projects are ongoing and which ones have been completed. Because they are records, do not use Slack’s “Edit message” feature on any posts in #proofreading-projects. (We will keep separate copies of these posts as a backup, but still, this rule will make life easier.) If you need to correct or add to a post, you can do so by posting a reply message to your initial post (instead of using the “Edit message” button).
 
+
 ### "No locked neurons" policy
 At all times, you are free to proofread any neurons in the dataset, regardless of if that neuron is part of another lab’s ongoing or completed proofreading project. We have a few reasons for adopting this policy:
 - If we allow labs to “lock” their neurons of interest, where no other labs are allowed to make edits to them, the number of “locked” neurons across the dataset may grow to a point that makes it a huge headache to actually do any work. We strongly wish to avoid this situation.
@@ -93,6 +105,7 @@ At all times, you are free to proofread any neurons in the dataset, regardless o
 - There is an easy-to-use “time travel” tool that straightforwardly allows you to see the state of the dataset at a past time. This means that labs always have the option to note down a specific time point that they want to use for analysis, and that analysis will then not be affected in any way by other users continuing to improve the reconstruction of that neuron. While this is an option, we discourage this and instead hope that labs will always make use of the most up-to-date data for their analyses.
 
 While our policy is that there are no “forbidden edits” or “locked neurons”, if you happen to notice that you have made an edit to a neuron of interest to another lab, sending the relevant person a Slack message about your edit may be appreciated, and so we encourage you to do this. Don’t bother doing this for edits that add or remove a tiny fragment, but, for instance, if you merge a reasonably large branch that was missed, sending a message about that edit would likely be appreciated.
+
 
 ### Rules about use of reconstructions produced by a different lab’s proofreading project
 _Some of the text below is directly inspired by [FlyWire’s “Fairness” principle](https://flywire.ai/principles.html)_.
@@ -108,8 +121,10 @@ If an agreement cannot be reached, a committee composed of Wei-Chung Lee, John T
 
 We view arbitration as a last resort. We hope to never need it, but we understand it may be the most logical way to resolve some situations. In the unlikely case that a single lab is repeatedly involved in disputes that require arbitration, we reserve the right to revoke access to the automated segmentation for specific labs.
 
+
 ### Synapses
 We do not currently have plans to support proofreading of the automated synapse predictions within neuroglancer. See [here](https://www.janelia.org/project-team/flyem/blog/recipe-for-a-connectome#hero-region:~:text=Validate%20synapse%20prediction.%20%20It%20is,connections%20could%20take%20~50%20proofreading%20years) for an argument about why manually proofreading synapses one-by-one is not believed to be a good use of time (even if we had the infrastructure for performing synapse proofreading, which we currently don’t).
+
 
 ### What role will CATMAID play at this point?
 - For projects already well underway in CATMAID, there are two main options:
@@ -118,6 +133,7 @@ We do not currently have plans to support proofreading of the automated synapse 
 - We highly recommend that groups not start new manual tracing efforts using CATMAID.
 - While it is possible to export neurons from the automated segmentation as skeletons and then import them into CATMAID where various skeletons can then be connected together and extended via manual tracing, we strongly discourage this approach, except for the situation where projects are already well underway in CATMAID (detailed above). We believe everyone will be better off if we agree to work collaboratively on proofreading the automated reconstructions, instead of importing fragments into CATMAID and doing merges and cuts there.
 - Once a neuron has been proofread essentially to completion in neuroglancer and is nearing ready for publication, we can then help import it into CATMAID where final edits can be made if desired (e.g. correcting a few synapses or twigs). We require that you make skeletonized versions of proofread neurons available on Virtual Fly Brain as part of your publication, as has been standard for papers that include skeleton reconstructions from FAFB. We can help you with this process.
+
 
 
 # Amendments to this document
