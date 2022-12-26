@@ -131,7 +131,7 @@ If an agreement cannot be reached, a committee composed of Wei-Chung Lee, John T
 We view arbitration as a last resort. We hope to never need it, but we understand it may be the most logical way to resolve some situations. In the unlikely case that a single lab is repeatedly involved in disputes that require arbitration, we reserve the right to revoke access to the automated segmentation for specific labs.
 
 #### Recognition of community organizers
-[The content of this section is currently being discussed and will be updated soon.]
+If your project benefited from early access to the FANC automated segmentation (before our preprint was posted to bioRxiv in December 2022), we ask that you add Jasper S Phelps, John C Tuthill, and Wei-Chung Allen Lee to either your author list or your acknowledgements section. We leave this decision to each lab to make based on their standards for authorship and the extent of the collaboration.
 
 
 ### What role will CATMAID play at this point?
