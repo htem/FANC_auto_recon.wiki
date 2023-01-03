@@ -10,5 +10,6 @@
 - [[Getting started in the FANC community]]
 
 ### Other info
+- [[Public data releases]]
 - [[Publications that include FANC data]]
 - [[Connectome analysis tools]]
