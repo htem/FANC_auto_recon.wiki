@@ -1,6 +1,6 @@
 Note that only members of the FANC community have access to the proofreadable segmentation. Users without proper permissions will see error messages if they try to use the links on this page.
 
-- [Recommended state][recommended state]
+- **[Recommended state][recommended state]**
 - [Minimal state][minimal state]
 - [Maximal state][maximal state]
 
