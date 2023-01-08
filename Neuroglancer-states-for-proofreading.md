@@ -32,7 +32,7 @@ There are a few other layers that users may find useful:
 The [maximal state][maximal state] contains the 3 layers from the minimal state plus these additional 3.
 
 
-## Recommended state - [link][recommended state]
+## Recommended state
 It is recommended to have the `nuclei (verified)` layer so you can keep an eye out for cells that have accidentally been omitted from the soma table. The `nuclei (all predictions)` and `postsynaptic sites` layers are not often useful during proofreading, and are not included in the [recommended state][recommended state].
 
 [minimal state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/4668249979486208
