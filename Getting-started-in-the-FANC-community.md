@@ -36,4 +36,4 @@ Now that the automated reconstructions are available, most community members wil
 - If you have completed the FlyWire training materials and now need us to administer a proofreading test (because you aren't working in FlyWire or you started in FlyWire November 2022 or later), add your email to [this Slack thread](https://app.slack.com/client/TL2K4CVFD/C01RZP5JH9C/thread/C01RZP5JH9C-1616523720.007000) and a community manager will DM you on Slack to set up a time.
 <img width="480" src="https://user-images.githubusercontent.com/23616964/208267129-12169a47-2d79-4926-b371-3eda85e37bcc.png">
 
-- Once you've completed these steps, a community manager will grant you access. The neuroglancer link for accessing the collaborative proofreading project can be found in [the first post in the #proofreading-access channel](https://fanc-reconstruction.slack.com/archives/C01RZP5JH9C/p1616522511001900).
+- Once you've completed these steps, a community manager will grant you access. The neuroglancer link for accessing the collaborative proofreading project can be found on the [[Neuroglancer states for proofreading]] page.
