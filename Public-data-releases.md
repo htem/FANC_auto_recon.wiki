@@ -1,4 +1,21 @@
-All publicly released data can be found in the Google Cloud Storage bucket `gs://lee-lab_female-adult-nerve-cord`. [View files in your browser](https://console.cloud.google.com/storage/browser/lee-lab_female-adult-nerve-cord). Sections below provide additional information and links to help interested users access and utilize the data.
+This page contains information about data from FANC that have been made available to the general public. Released data fall into two categories, manual reconstructions and automated reconstructions.
+
+# Manual reconstructions (2021-2022)
+Manual skeleton reconstructions of neurons and synapses performed in CATMAID. These are all hosted by Virtual Fly Brain at https://catmaid.virtualflybrain.org/
+
+### Phelps, Hildebrand, Graham et al. 2021 Cell ([link](https://www.lee.hms.harvard.edu/phelps-hildebrand-graham-et-al-2021))
+- See https://github.com/htem/GridTape_VNC_paper/tree/main/neuron_reconstructions for skeleton reconstructions of neurons in .swc format. These are all also available through Virtual Fly Brain's catmaid instance [here](https://fanc.catmaid.virtualflybrain.org/?pid=1&zp=55260&yp=512482.5999999994&xp=173092.19999999998&tool=tracingtool&sid0=1&s0=9&help=true&layout=h(XY,%20%7B%20type:%20%22neuron-search%22,%20id:%20%22neuron-search-1%22,%20options:%20%7B%22annotation-name%22:%20%22publication%22%7D%7D,%200.6)).
+- See https://github.com/htem/GridTape_VNC_paper for additional 
+
+### Chen et al. 2021 Current Biology ([link](https://www.cell.com/current-biology/fulltext/S0960-9822(21)01275-6))
+
+### Aymanns, Chen, and Ramdya 2022 eLife ([link](https://elifesciences.org/articles/81527))
+
+
+# Automated reconstructions (2023-present)
+Automated reconstructions of neurons, synapses, and nuclei using convolutional neural networks. These are all released through the Google Cloud Storage bucket `gs://lee-lab_female-adult-nerve-cord`.
+- [View the storage bucket in your browser](https://console.cloud.google.com/storage/browser/lee-lab_female-adult-nerve-cord)
+- [**View the data in neuroglancer**](https://neuroglancer-demo.appspot.com/#!%7B%22dimensions%22:%7B%22x%22:%5B4.3e-9%2C%22m%22%5D%2C%22y%22:%5B4.3e-9%2C%22m%22%5D%2C%22z%22:%5B4.5e-8%2C%22m%22%5D%7D%2C%22position%22:%5B49785.8125%2C100498.7734375%2C2200.5%5D%2C%22crossSectionScale%22:53.517034227489965%2C%22projectionOrientation%22:%5B0.00024079365539364517%2C0.15058565139770508%2C0.0029396775644272566%2C0.9885925650596619%5D%2C%22projectionScale%22:268780.20695474726%2C%22layers%22:%5B%7B%22type%22:%22image%22%2C%22source%22:%22precomputed://gs://lee-lab_female-adult-nerve-cord/alignmentV4/em/rechunked%22%2C%22tab%22:%22source%22%2C%22name%22:%22FANCv4%22%7D%2C%7B%22type%22:%22segmentation%22%2C%22source%22:%7B%22url%22:%22precomputed://gs://lee-lab_female-adult-nerve-cord/alignmentV4/segmentation/seg_mar2021%22%2C%22subsources%22:%7B%22default%22:true%2C%22mesh%22:true%7D%2C%22enableDefaultSubsources%22:false%7D%2C%22tab%22:%22rendering%22%2C%22selectedAlpha%22:0.4%2C%22name%22:%22segmentation-mar2021-unproofread%22%7D%2C%7B%22type%22:%22annotation%22%2C%22source%22:%22precomputed://gs://lee-lab_female-adult-nerve-cord/alignmentV4/synapses/synapses_Nov2022_sharded%22%2C%22tab%22:%22annotations%22%2C%22annotationColor%22:%22#e036ec%22%2C%22name%22:%22synaptic-links%22%7D%2C%7B%22type%22:%22segmentation%22%2C%22source%22:%7B%22url%22:%22precomputed://gs://lee-lab_female-adult-nerve-cord/alignmentV4/nuclei/nuclei_seg_Mar2022_verified%22%2C%22subsources%22:%7B%22default%22:true%2C%22mesh%22:true%7D%2C%22enableDefaultSubsources%22:false%7D%2C%22tab%22:%22rendering%22%2C%22selectedAlpha%22:0.9%2C%22name%22:%22nuclei%20%28verified%29%22%7D%2C%7B%22type%22:%22segmentation%22%2C%22source%22:%7B%22url%22:%22precomputed://gs://lee-lab_female-adult-nerve-cord/alignmentV4/volume_meshes%22%2C%22subsources%22:%7B%22mesh%22:true%7D%2C%22enableDefaultSubsources%22:false%7D%2C%22tab%22:%22rendering%22%2C%22objectAlpha%22:0.15%2C%22segments%22:%5B%221%22%5D%2C%22segmentDefaultColor%22:%22#bfbfbf%22%2C%22name%22:%22region-outlines%22%7D%2C%7B%22type%22:%22segmentation%22%2C%22source%22:%22precomputed://gs://lee-lab_female-adult-nerve-cord/alignmentV4/nuclei/nuclei_seg_Mar2022%22%2C%22tab%22:%22rendering%22%2C%22selectedAlpha%22:90%2C%22name%22:%22nuclei%20%28all%20predictions%29%22%2C%22visible%22:false%7D%5D%2C%22selectedLayer%22:%7B%22layer%22:%22nuclei%20%28all%20predictions%29%22%7D%2C%22layout%22:%22xy-3d%22%7D)
 
 ## Azevedo, Lesser, Mark, Phelps et al. 2022 bioRxiv ([link](https://www.biorxiv.org/content/10.1101/2022.12.15.520299))
-todo
+This paper reports the 
