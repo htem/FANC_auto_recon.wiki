@@ -28,7 +28,8 @@ Now that the automated reconstructions are available, most community members wil
 ### Data access
 - Be sure you have read the [[Community Code of Conduct]].
 - Put a thumbs up on [this Slack post](https://app.slack.com/client/TL2K4CVFD/C01RZP5JH9C/thread/C01RZP5JH9C-1617404290.005300) (screenshot below) to indicate you have read and agree to follow the Code of Conduct.
-<img width="480" src="https://user-images.githubusercontent.com/23616964/208266957-dff63781-76d7-4292-8881-041052a39b73.png">
+<img width=480 src="https://user-images.githubusercontent.com/23616964/212321648-9ecfb145-4922-4bc7-8d8c-14469d99cf1a.png">
+
 
 - If you have done work in FlyWire/FAFB prior to November 2022 and so you’ve taken and passed FlyWire’s proofreading test, add your email to [this Slack thread](https://app.slack.com/client/TL2K4CVFD/C01RZP5JH9C/thread/C01RZP5JH9C-1616523441.004400).
 <img width="480" src="https://user-images.githubusercontent.com/23616964/208267059-ea6f4b02-935d-42ec-a4cd-2d7ae8a87bbc.png">
