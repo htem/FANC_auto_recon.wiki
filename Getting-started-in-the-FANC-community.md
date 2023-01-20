@@ -23,7 +23,7 @@ Now that the automated reconstructions are available, most community members wil
 ### Training
 - Go through the [FlyWire training materials](https://docs.google.com/document/d/1ItdRpMybhx1ebjI41TQZDFIymfruk_GiZu4ztP6f3OM).
 - Here's a handy [Neuroglancer commands cheatsheet](https://docs.google.com/document/d/1tjy6axXvxVcfvrYiBbJsLTSx1Y3rTGI_HcXKETIqyiM/edit).
-- Practice proofreading for at least an hour using the sandbox, a for-practice-only version of the FANC automated reconstruction: [Sandbox link](https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/4801277405954048).
+- Practice proofreading for at least an hour using the sandbox, a for-practice-only version of the FANC automated reconstruction: [Sandbox link](https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/5492719786917888).
 
 ### Data access
 - Be sure you have read the [[Community Code of Conduct]].
