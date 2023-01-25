@@ -35,6 +35,9 @@ The [maximal state][maximal state] contains the 3 layers from the minimal state 
 ## Recommended state
 It is recommended to have the `nuclei (verified)` layer so you can keep an eye out for cells that have accidentally been omitted from the soma table. The `nuclei (all predictions)` and `postsynaptic sites` layers are not often useful during proofreading, and are not included in the [recommended state][recommended state].
 
+## Alternative data locations
+The default FANCv4 image data (`precomputed://gs://lee-lab_female-adult-nerve-cord/alignmentV4/em/rechunked`) is stored on servers in the US. A lower resolution copy of the image data (a copy that excludes the two highest resolution layers, mip0 and mip1) is stored in Tokyo, at `precomputed://gs://lee-lab_female-adult-nerve-cord_tokyo-storage/alignmentV4/em/rechunked`. Users closer to Japan than the US may find it convenient to use a neuroglancer state that pulls image data from that location instead. Here is the recommended state but with layer 1 pulling image data from Tokyo: [Japan state](https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/6523428521639936).
+
 [minimal state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/4668249979486208
 [maximal state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/6497837328105472
 [recommended state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/5900173569949696
