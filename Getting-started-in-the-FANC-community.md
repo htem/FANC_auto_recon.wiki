@@ -3,7 +3,7 @@ This page contains information for the community of labs that are collaborating 
 ## Onboarding new members
 - Wei/Jasper will invite you to [fanc-reconstruction.slack.com](https://fanc-reconstruction.slack.com/).
 - Please have your Slack display name include which lab you’re in, e.g. “Jasper Phelps (Ramdya Lab)”. To do this, click on your own name while in Slack, then press “edit profile” add “([lab name])” to your “Display name”.
-- [Join all the channels](https://fanc-reconstruction.slack.com/archives/CLDH21J4U/p1611457564003100).
+- [Join all the Slack channels](https://fanc-reconstruction.slack.com/archives/CLDH21J4U/p1611457564003100) (or at the very least join #neuron-gallery, #proofreading-access, #proofreading-help, and #proofreading-projects).
 - Make sure your information is in the [FANC contact sheet](https://fanc-reconstruction.slack.com/archives/CLDH21J4U/p1563207811001500).
 
 ## Code of Conduct
