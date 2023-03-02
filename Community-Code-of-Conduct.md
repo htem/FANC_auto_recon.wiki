@@ -16,7 +16,7 @@ We use Slack for communication within the community: http://fanc-reconstruction.
 
 
 # Code of conduct for manual tracing through CATMAID
-If you are joining the community after March 2021, you likely will not be working in CATMAID and can skip to the Neuroglancer section.
+**If you are joining the community after March 2021, you likely will not be working in CATMAID and can skip to the Neuroglancer section.**
 
 Community members may trace neurons and synapses in FANC using a CATMAID server hosted by the Lee lab. We follow a workflow pioneered by Albert Cardona and collaborators in the first instar larva TEM volume (see [Ohyama, Schneider-Mizell et al. 2015 _Nature_](https://www.nature.com/articles/nature14297) and [Schneider-Mizell, Gerhard et al. 2016 _eLife_](https://elifesciences.org/articles/12059)) and in large part adopted by Davi Bock and the FAFB community ([Zheng, Lauritzen et al. 2018 _Cell_](https://www.cell.com/cell/fulltext/S0092-8674(18)30787-6)). For tracing in FANC, we are in large part mirroring what has been done for FAFB.
 
