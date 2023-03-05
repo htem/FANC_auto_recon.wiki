@@ -9,6 +9,7 @@
 - [[Community Code of Conduct]]
 - [[Getting started in the FANC community]]
 - [[Neuroglancer states for proofreading]]
+- [[Neuron annotations]]
 
 ### Other info
 - [[Public data releases]]
