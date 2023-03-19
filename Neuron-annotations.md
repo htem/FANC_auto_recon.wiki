@@ -22,7 +22,7 @@ The section headers are not ever used as a tag on any specific neuron, but they 
   - neck motor neuron
   - wing motor neuron
   - haltere motor neuron
-- efferent neuron
+- efferent non-motor neuron
   - UM neuron
     - T1 leg UM neuron
     - T2 leg UM neuron
