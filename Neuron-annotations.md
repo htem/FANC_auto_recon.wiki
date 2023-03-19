@@ -23,7 +23,14 @@ The section headers are not ever used as a tag on any specific neuron, but they 
   - wing motor neuron
   - haltere motor neuron
 - efferent neuron
-  - DUM neuron
+  - UM neuron
+    - T1 leg UM neuron
+    - T2 leg UM neuron
+    - T3 leg UM neuron
+    - neck UM neuron
+    - wing UM neuron
+    - haltere UM neuron
+    - abdominal UM neuron
 
 ### projection pattern
 - local
