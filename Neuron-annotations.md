@@ -5,7 +5,7 @@ This section describes the hierarchical organization of annotations present in t
 
 The section headers are not ever used as a tag on any specific neuron, but they are listed in the tag2 column to group its children under a common term.
 
-### sensory/central/motor
+### primary class
 - sensory neuron
   - chordotonal neuron
   - bristle neuron
