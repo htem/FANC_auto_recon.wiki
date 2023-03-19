@@ -41,14 +41,14 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 ### neuron identity
 Freeform text annotations indicating a neuron's specific cell type / name / identity
 
-### other
-Freeform text annotations in a category not covered above
 
 ## [wing_motor_neuron_table_v0](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/wing_motor_neuron_table_v0)
 Specific identities of the wing motor neurons
 
+
 ## [motor_neuron_table_v7](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/motor_neuron_table_v7)
 Specific identities of the front leg motor neurons
+
 
 ## [neurotransmitter_hemilineage_table](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/neurotransmitter_hemilineage_table)
 Information on the hemilineage identity of neurons, which also reveals their primary fast neurotransmitter.
