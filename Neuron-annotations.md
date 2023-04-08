@@ -11,8 +11,8 @@ The section headers are not ever used as a tag on any specific neuron, but they 
   - bristle neuron
   - hair plate neuron
   - campaniform sensillum neuron
-  - ascending neuron `(rare - most ascending neurons are central neurons)`
   - descending neuron `(rare - most descending neurons are central neurons)`
+  - ascending neuron `(rare - most ascending neurons are central neurons)`
 - central neuron
   - descending neuron
   - ascending neuron
