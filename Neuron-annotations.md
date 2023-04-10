@@ -13,10 +13,10 @@ The section headers are not ever used as a tag on any specific neuron, but they 
   - campaniform sensillum neuron
   - descending neuron `(rare - most descending neurons are central neurons)`
   - ascending neuron `(rare - most ascending neurons are central neurons)`
-- central neuron
+- central neuron `(any neuron that stays within the central nervous system, i.e. the brain and/or VNC)`
   - descending neuron
   - ascending neuron
-  - VNC interneuron
+  - VNC interneuron `(any neuron that has no branches that leave the VNC)`
 - motor neuron
   - T1 leg motor neuron
   - T2 leg motor neuron
@@ -35,10 +35,10 @@ The section headers are not ever used as a tag on any specific neuron, but they 
     - abdominal UM neuron
 
 ### projection pattern
-- local
-- intersegmental
-- unilateral
-- bilateral
+- local `(all branches stay within one neuropil)`
+- intersegmental `(has branches in multiple segments of the VNC – T1, T2, T3, and/or abdominal ganglion)`
+- unilateral `(no branches cross the midline)`
+- bilateral `(some branches cross the midline)`
 
 ### neuron identity
 Freeform text annotations indicating a neuron's specific cell type / name / identity
