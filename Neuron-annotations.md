@@ -29,13 +29,16 @@ The section headers are not ever used as a tag on any specific neuron, but they 
     - haltere UM neuron
     - abdominal UM neuron
 
-### projection pattern
+### anterior-posterior projection pattern
 - descending `(axon comes from the brain to the VNC)`
 - ascending `(axon goes from the VNC to the brain)`
 - local `(all synaptic inputs and outputs are within one neuropil)`
 - intersegmental `(makes synaptic connections in multiple segments of the VNC. The VNC segments are: T1 leg, T2 leg, T3 leg, neck, wing, haltere, abdomen)`
+
+### left-right projection pattern
 - unilateral `(all synaptic connections are on one side of the VNC's midplane)`
 - bilateral `(has synaptic connections on both sides of the VNC's midplane)`
+- midplane `(all or nearly all branches stay near the VNC's midplane)`
 
 ### neuron identity
 Freeform text annotations indicating a neuron's specific cell type / name / identity
