@@ -13,12 +13,14 @@ The section headers are not ever used as a tag on any specific neuron, but they 
   - campaniform sensillum neuron
 - central neuron `(any neuron that stays within the central nervous system, i.e. the brain and/or VNC)`
 - motor neuron
-  - T1 leg motor neuron
-  - T2 leg motor neuron
-  - T3 leg motor neuron
+  - leg motor neuron
+    - T1 leg motor neuron
+    - T2 leg motor neuron
+    - T3 leg motor neuron
   - neck motor neuron
   - wing motor neuron
   - haltere motor neuron
+  - abdominal motor neuron
 - efferent non-motor neuron
   - UM neuron
     - T1 leg UM neuron
