@@ -1,10 +1,11 @@
 This page contains information for the community of labs that are collaborating to proofread the FANC connectome.
 
 ## Onboarding new members
-- Wei/Jasper will invite you to [fanc-reconstruction.slack.com](https://fanc-reconstruction.slack.com/).
-- Please have your Slack display name include which lab you’re in, e.g. “Jasper Phelps (Ramdya Lab)”. To do this, click on your own name while in Slack, then press “edit profile” add “([lab name])” to your “Display name”.
-- [Join all the Slack channels](https://fanc-reconstruction.slack.com/archives/CLDH21J4U/p1611457564003100) (or at the very least join #neuron-gallery, #proofreading-access, #proofreading-help, and #proofreading-projects).
-- Make sure your information is in the [FANC contact sheet](https://fanc-reconstruction.slack.com/archives/CLDH21J4U/p1563207811001500).
+- PI/Project lead: Invite the person to [fanc-reconstruction.slack.com](https://fanc-reconstruction.slack.com/) by clicking on the "FANC Community" title in the top-left of Slack, then clicking "Invite people to FANC Community" (see screenshot below). A community manager will approve the invite.  
+  <img width="252" alt="image" src="https://github.com/htem/FANC_auto_recon/assets/23616964/c4b7f185-f6c9-48eb-a4f3-419d43a6b4fd">
+- New member: Update your Slack display name to include your lab name, e.g. `Jasper Phelps (Ramdya Lab)`. To do this, click on your own name while in Slack, then press “edit profile” add `([X] Lab)` to the end of your “Display name”. (Make sure you set your "Display name", not your "Full name"!)
+- New member: [Join all the Slack channels](https://fanc-reconstruction.slack.com/archives/CLDH21J4U/p1611457564003100) (or at the very least join #neuron-gallery, #proofreading-access, #proofreading-help, and #proofreading-projects).
+- PI/Project lead or new member: Add the new member's name and contact email to the [FANC contact sheet](https://fanc-reconstruction.slack.com/archives/CLDH21J4U/p1563207811001500).
 
 ## Code of Conduct
 - Read the [[Community Code of Conduct]].
