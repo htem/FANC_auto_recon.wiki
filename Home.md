@@ -1,5 +1,5 @@
 ### Community managed by
-- Jasper Phelps: jasper.s.phelps@gmail.com / [Website](https://linktr.ee/jasperphelps) / [GitHub](https://github.com/jasper-tms)
+- Jasper Phelps: jasper.s.phelps@gmail.com / [Website](http://jasper.science) / [GitHub](https://github.com/jasper-tms)
 - Wei-Chung Allen Lee: wei-chung_lee@hms.harvard.edu / [Website](https://lee.hms.harvard.edu/) / [GitHub](https://github.com/htem)
 
 ## Table of Contents
