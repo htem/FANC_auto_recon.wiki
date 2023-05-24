@@ -45,6 +45,11 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 ### neuron identity
 Freeform text annotations indicating a neuron's specific cell type / name / identity
 
+### publication
+See also [[Publications that include FANC data]]
+- Azevedo Lesser Mark Phelps et al. 2022
+- Lesser Azevedo et al. 2023
+
 
 ## [wing_motor_neuron_table_v0](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/wing_motor_neuron_table_v0)
 Specific identities of the wing motor neurons
