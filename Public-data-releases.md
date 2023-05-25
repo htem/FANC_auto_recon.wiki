@@ -22,4 +22,4 @@ Reconstructions accompanying each publication are being deposited into the Googl
 - The muscle target of each motor neuron was also determined. See the annotation layer in the link above to learn which muscle each motor neuron innervates.
 
 ## Lesser, Azevedo, et al. 2023 bioRxiv (link coming soon)
-- Proofread premotor neuron reconstructions as of May 24th, 2023 (specifically `datetime.datetime.fromtimestamp(1685002201.254304)`) can be found at TODO
+- Proofread premotor neuron reconstructions as of May 25th, 2023 (specifically `datetime.datetime.fromtimestamp(1685002201.254304)`) can be found at TODO
