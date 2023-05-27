@@ -20,6 +20,6 @@ Below is a list of publications that include data from FANC. Many of these publi
 - [[Aymanns, Chen, and Ramdya 2022 eLife]]
 
 ### Automated reconstructions (2022-present)
-Reconstructions accompanying each publication are being deposited into the Google Cloud Storage bucket gs://lee-lab_female-adult-nerve-cord. [View the storage bucket in your browser](https://console.cloud.google.com/storage/browser/lee-lab_female-adult-nerve-cord).
+Reconstructions accompanying each publication are being deposited into the Google Cloud Storage bucket `gs://lee-lab_female-adult-nerve-cord`. [View the storage bucket in your browser](https://console.cloud.google.com/storage/browser/lee-lab_female-adult-nerve-cord).
 - [[Azevedo, Lesser, Mark, Phelps, et al. 2022 bioRxiv]]
 - [[Lesser, Azevedo, et al. 2023 bioRxiv]]
