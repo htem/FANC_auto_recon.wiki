@@ -14,3 +14,10 @@ Read the manuscript: "Tools for comprehensive reconstruction and analysis of Dro
   - All wing motor neurons (TODO link)
     - TODO subset 1
     - etc
+
+### For FANC community members
+#proofreading-projects posts related to this publication:
+  - [Leg motor neuron project described: May 21, 2021](https://fanc-reconstruction.slack.com/archives/C01T711UC3C/p1621629032004700)
+  - [Leg motor neuron project announced as completed: Dec 8, 2022](https://fanc-reconstruction.slack.com/archives/C01T711UC3C/p1670517161766699?thread_ts=1621629032.004700&cid=C01T711UC3C)
+  - [Wing motor neuron project described: May 24, 2021](https://fanc-reconstruction.slack.com/archives/C01T711UC3C/p1621892340005800)
+  - [Wing motor neuron project announced as completed: Dec 2, 2022](https://fanc-reconstruction.slack.com/archives/C01T711UC3C/p1670005148105659?thread_ts=1621892340.005800&cid=C01T711UC3C)
