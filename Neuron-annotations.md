@@ -46,7 +46,7 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 Freeform text annotations indicating a neuron's specific cell type / name / identity
 
 ### publication
-See also [[Publications that include FANC data]]
+See also [[Home#Publications and public data releases]]
 - Azevedo Lesser Mark Phelps et al. 2022
 - Lesser Azevedo et al. 2023
 
