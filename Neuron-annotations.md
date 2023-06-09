@@ -31,6 +31,11 @@ The section headers are not ever used as a tag on any specific neuron, but they 
     - haltere UM neuron
     - abdominal UM neuron
 
+### soma side
+- left soma
+- middle soma
+- right soma
+
 ### anterior-posterior projection pattern
 - descending `(axon comes from the brain to the VNC)`
 - ascending `(axon goes from the VNC to the brain)`
