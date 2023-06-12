@@ -3,19 +3,48 @@ Title: "Synaptic architecture of leg and wing motor control networks in Drosophi
 GitHub repository with this paper's analysis code: https://github.com/tuthill-lab/Lesser_Azevedo_2023
 
 ## Public data releases
-The neuron reconstructions and connectivity data below were exported from FANC on May 25th, 2023 – specifically [CAVE](https://annotationframeworkclient.readthedocs.io/en/master/) materialization v604, which has a timestamp of 1685002201.254304 (use `datetime.datetime.fromtimestamp(1685002201.254304, datetime.timezone.utc)` in Python):
+The neuron reconstructions and connectivity data below were exported from FANC on May 25th, 2023 – specifically [CAVE](https://annotationframeworkclient.readthedocs.io/en/master/) materialization v604, which has a timestamp of 1685002201.254304 (use `datetime.datetime.fromtimestamp(1685002201.254304, datetime.timezone.utc)` in Python).
+
 ### Proofread motor neuron reconstructions
-See [[Azevedo, Lesser, Mark, Phelps, et al. 2022 bioRxiv]]'s public data release section
+See [[Azevedo, Lesser, Mark, Phelps, et al. 2022 bioRxiv]]'s public data release section, and see links in the section headers below.
+
 ### Proofread premotor neuron reconstructions
-#### Premotor neurons targeting the "coxa stance pool"
+
+#### Premotor neurons targeting the ["coxa swing" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Coxa_swing_module.json):
 - [Local interneurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/local_coxa_swing.json)
 - [Intersegmental neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/intersegmental_coxa_swing.json)
 - [Ascending neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/ascending_coxa_swing.json)
 - [Sensory neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/sensory_coxa_swing.json)
 - [Descending neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/descending_coxa_swing.json)
-  
+
+#### Premotor neurons targeting the ["coxa stance" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Coxa_stance_module.json):
+
+#### Premotor neurons targeting the ["Femur/Trochanter extend" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Trochanter_extend_module.json):
+
+#### Premotor neurons targeting the ["Femur/Trochanter flex" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Trochanter_flex_module.json):
+
+#### Premotor neurons targeting the ["Femur reductor" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Femur_reductor_module.json)
+
+#### Premotor neurons targeting the ["Tibia extend" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tibia_extend_module.json)
+
+#### Premotor neurons targeting the ["Tibia flex A" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tibia_flex_A_module.json)
+
+#### Premotor neurons targeting the ["Tibia flex B" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tibia_flex_B_module.json)
+
+#### Premotor neurons targeting the ["Tibia flex C" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tibia_flex_C_module.json)
+
+#### Premotor neurons targeting the ["Substrate grip" (claw control) motor neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Substrate_grip_module.json)
+
+#### Premotor neurons targeting the ["Tarsus control" motor neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tarsus_control_module.json)
+
+
+
 ### Premotor-to-motor neuron connectivity matrices
 TODO
+
+### Hemilineage identities for proofread local and intersegmental premotor neurons
+#### GABAergic
+[13A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/13A.json), [9A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/9A.json), [13B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/13B.json), [6B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/6B.json), [5B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/5B.json), [3B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/3B.json), [6A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/6A.json), [0A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/0A.json), [11B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/11B.json)
 
 
 ## For FANC community members
