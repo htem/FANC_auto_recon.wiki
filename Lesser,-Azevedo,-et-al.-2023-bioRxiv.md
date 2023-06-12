@@ -1,4 +1,4 @@
-Preprint posted May 31, 2023: https://www.biorxiv.org/content/10.1101/2023.05.30.542725  
+Preprint posted to bioRxiv on May 31, 2023: https://www.biorxiv.org/content/10.1101/2023.05.30.542725  
 Title: "Synaptic architecture of leg and wing motor control networks in Drosophila"  
 GitHub repository with this paper's analysis code: https://github.com/tuthill-lab/Lesser_Azevedo_2023
 
