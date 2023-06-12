@@ -1,4 +1,4 @@
-Preprint posted June 9, 2023: https://www.biorxiv.org/content/10.1101/2023.06.07.544074  
+Preprint posted to bioRxiv on June 9, 2023: https://www.biorxiv.org/content/10.1101/2023.06.07.544074  
 Title: "Organization of an Ascending Circuit that Conveys Flight Motor State"  
 
 ## Public data release
