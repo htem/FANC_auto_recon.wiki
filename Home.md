@@ -24,3 +24,4 @@ Manual skeleton reconstructions of neurons and synapses performed in CATMAID. Th
 Most of the data accompanying each publication below is being deposited into the Google Cloud Storage bucket `gs://lee-lab_female-adult-nerve-cord`. [View the storage bucket in your browser](https://console.cloud.google.com/storage/browser/lee-lab_female-adult-nerve-cord), and click on each link below for more information.
 - [[Azevedo, Lesser, Mark, Phelps, et al. 2022 bioRxiv]]
 - [[Lesser, Azevedo, et al. 2023 bioRxiv]]
+- [[Cheong, Boone, Bennett et al. 2023 bioRxiv]]
