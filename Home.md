@@ -1,3 +1,7 @@
+FANC (pronounced "fancy") is the Female Adult Nerve Cord, a GridTape-TEM dataset of an adult Drosophila melanogaster's ventral nerve cord. The dataset was first published in [Phelps, Hildebrand, Graham et al. 2021 Cell](https://www.lee.hms.harvard.edu/phelps-hildebrand-graham-et-al-2021), after which we applied automated methods for reconstructing neurons, synapses, and nuclei to accelerate reconstruction of the ventral nerve cord connectome, as described in [Azevedo, Lesser, Mark, Phelps et al. 2022 bioRxiv](https://www.biorxiv.org/content/10.1101/2022.12.15.520299). We now oversee a collaborative effort including over 20 labs to finish the FANC connectome by manually correcting the remaining errors in the automated reconstructions. As of June 2023, about a third of the neurons in FANC have been proofread.
+
+For more information, view [this repository's README](https://github.com/htem/FANC_auto_recon) and read the sections below.
+
 ## Collaborative connectome reconstruction community
 
 ### Community managed by
