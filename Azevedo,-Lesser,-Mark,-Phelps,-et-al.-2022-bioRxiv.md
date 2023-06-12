@@ -21,6 +21,8 @@ The neurons below were exported from FANC on May 25th, 2023 – specifically [CA
 - etc
 
 ### For FANC community members
+The 199 motor neurons included in this paper are annotated with "Azevedo Lesser Mark Phelps et al. 2022" in the `neuron_information` CAVE table.
+
 #proofreading-projects posts related to this publication:
   - [Leg motor neuron project described: May 21, 2021](https://fanc-reconstruction.slack.com/archives/C01T711UC3C/p1621629032004700)
   - [Leg motor neuron project announced as completed: Dec 8, 2022](https://fanc-reconstruction.slack.com/archives/C01T711UC3C/p1670517161766699?thread_ts=1621629032.004700&cid=C01T711UC3C)
