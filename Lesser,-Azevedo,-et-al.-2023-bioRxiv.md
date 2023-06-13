@@ -10,42 +10,52 @@ See [[Azevedo, Lesser, Mark, Phelps, et al. 2022 bioRxiv]]'s public data release
 
 ### Proofread premotor neuron reconstructions
 
-#### Premotor neurons targeting the ["coxa swing" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Coxa_swing_module.json):
-- [Local interneurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/local_coxa_swing.json)
-- [Intersegmental neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/intersegmental_coxa_swing.json)
-- [Ascending neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/ascending_coxa_swing.json)
-- [Sensory neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/sensory_coxa_swing.json)
-- [Descending neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/descending_coxa_swing.json)
+**Premotor neurons targeting the ["coxa swing" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Coxa_swing_module.json):**  
+[Local interneurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/local_coxa_swing.json) / [Intersegmental neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/intersegmental_coxa_swing.json) / [Ascending neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/ascending_coxa_swing.json) / [Sensory neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/sensory_coxa_swing.json) / [Descending neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/descending_coxa_swing.json)
 
-#### Premotor neurons targeting the ["coxa stance" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Coxa_stance_module.json):
+**Premotor neurons targeting the ["coxa stance" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Coxa_stance_module.json):**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
 
-#### Premotor neurons targeting the ["Femur/Trochanter extend" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Trochanter_extend_module.json):
+**Premotor neurons targeting the ["Femur/Trochanter extend" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Trochanter_extend_module.json):**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
 
-#### Premotor neurons targeting the ["Femur/Trochanter flex" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Trochanter_flex_module.json):
+**Premotor neurons targeting the ["Femur/Trochanter flex" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Trochanter_flex_module.json):**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
 
-#### Premotor neurons targeting the ["Femur reductor" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Femur_reductor_module.json)
+**Premotor neurons targeting the ["Femur reductor" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Femur_reductor_module.json):**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
 
-#### Premotor neurons targeting the ["Tibia extend" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tibia_extend_module.json)
+**Premotor neurons targeting the ["Tibia extend" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tibia_extend_module.json):**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
 
-#### Premotor neurons targeting the ["Tibia flex A" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tibia_flex_A_module.json)
+**Premotor neurons targeting the ["Tibia flex A" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tibia_flex_A_module.json):**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
 
-#### Premotor neurons targeting the ["Tibia flex B" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tibia_flex_B_module.json)
+**Premotor neurons targeting the ["Tibia flex B" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tibia_flex_B_module.json):**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
 
-#### Premotor neurons targeting the ["Tibia flex C" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tibia_flex_C_module.json)
+**Premotor neurons targeting the ["Tibia flex C" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tibia_flex_C_module.json):**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
 
-#### Premotor neurons targeting the ["Substrate grip" (claw control) motor neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Substrate_grip_module.json)
+**Premotor neurons targeting the ["Substrate grip" (claw control) motor neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Substrate_grip_module.json):**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
 
-#### Premotor neurons targeting the ["Tarsus control" motor neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tarsus_control_module.json)
-
+**Premotor neurons targeting the ["Tarsus control" motor neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tarsus_control_module.json):**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
 
 
 ### Premotor-to-motor neuron connectivity matrices
 TODO
 
 ### Hemilineage identities for proofread local and intersegmental premotor neurons
-#### GABAergic
-[13A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/13A.json), [9A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/9A.json), [13B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/13B.json), [6B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/6B.json), [5B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/5B.json), [3B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/3B.json), [6A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/6A.json), [0A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/0A.json), [11B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/11B.json)
+#### GABAergic lineages
+[13A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/13A.json) / [9A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/9A.json) / [13B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/13B.json) / [6B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/6B.json) / [5B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/5B.json) / [3B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/3B.json) / [6A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/6A.json) / [0A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/0A.json) / [11B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/11B.json)
 
+#### Glutamatergic lineages
+14A / 21A / 8A / 16 / 2A
+
+#### Cholinergic lineages
+22A / 3A / 4B / 20A / 1A / 23B / 11A / 18B / 7B / 19B / 12A / 8B / 17A
 
 ## For FANC community members
 #proofreading-projects posts related to this publication:
