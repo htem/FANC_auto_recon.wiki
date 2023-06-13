@@ -54,6 +54,7 @@ Freeform text annotations indicating a neuron's specific cell type / name / iden
 See also [[Home#Publications and public data releases]]
 - Azevedo Lesser Mark Phelps et al. 2022
 - Lesser Azevedo et al. 2023
+- Cheong Boone Bennett et al. 2023
 
 
 ## [wing_motor_neuron_table_v0](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/wing_motor_neuron_table_v0)
