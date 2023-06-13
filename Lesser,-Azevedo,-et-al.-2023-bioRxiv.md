@@ -8,7 +8,7 @@ The neuron reconstructions and connectivity data below were exported from FANC o
 ### Proofread motor neuron reconstructions
 See [[Azevedo, Lesser, Mark, Phelps, et al. 2022 bioRxiv]]'s public data release section, and see links in the section headers below.
 
-### Proofread premotor neuron reconstructions
+### Proofread leg premotor neuron reconstructions
 
 **Premotor neurons targeting the ["coxa swing" motor neuron module](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Coxa_swing_module.json):**  
 [Local interneurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/local_coxa_swing.json) / [Intersegmental neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/intersegmental_coxa_swing.json) / [Ascending neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/ascending_coxa_swing.json) / [Sensory neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/sensory_coxa_swing.json) / [Descending neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/descending_coxa_swing.json)
@@ -42,6 +42,33 @@ Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neuron
 
 **Premotor neurons targeting the ["Tarsus control" motor neurons](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/mn_Tarsus_control_module.json):**  
 Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
+
+### Proofread wing premotor neuron reconstructions
+
+**Premotor neurons targeting the DLM motor neurons:**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
+
+**Premotor neurons targeting the DVM motor neurons:**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
+
+**Premotor neurons targeting the "Tension" motor neuron module:**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
+
+**Premotor neurons targeting the "Steering A" motor neuron module:**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
+
+**Premotor neurons targeting the "Steering B" motor neuron module:**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
+
+**Premotor neurons targeting the "Steering C" motor neuron module:**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
+
+**Premotor neurons targeting the hg2 motor neurons:**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
+
+**Premotor neurons targeting the "Steering D" motor neuron module:**  
+Local interneurons / Intersegmental neurons / Ascending neurons / Sensory neurons / Descending neurons
+
 
 
 ### Premotor-to-motor neuron connectivity matrices
