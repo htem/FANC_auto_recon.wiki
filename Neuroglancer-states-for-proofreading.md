@@ -36,8 +36,9 @@ The [maximal state][maximal state] contains the 3 layers from the minimal state 
 It is recommended to have the `nuclei (verified)` layer so you can keep an eye out for cells that have accidentally been omitted from the soma table. The `nuclei (all predictions)` and `postsynaptic sites` layers are not often useful during proofreading, and are not included in the [recommended state][recommended state].
 
 ## Alternative data locations
-The default FANCv4 image data (`precomputed://gs://lee-lab_female-adult-nerve-cord/alignmentV4/em/rechunked`) is stored on servers in the US. A lower resolution copy of the image data (a copy that excludes the two highest resolution layers, mip0 and mip1) is stored in Tokyo, at `precomputed://gs://lee-lab_female-adult-nerve-cord_tokyo-storage/alignmentV4/em/rechunked`. Users closer to Japan than the US may find it convenient to use a neuroglancer state that pulls image data from that location instead. Here is the recommended state but with layer 1 pulling image data from Tokyo: [Japan state](https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/6523428521639936).
+The default FANCv4 image data (`precomputed://gs://lee-lab_female-adult-nerve-cord/alignmentV4/em/rechunked`) is stored on servers in the US. A lower resolution copy of the image data (a copy that excludes the two highest resolution layers, mip0 and mip1) is stored in Tokyo, at `precomputed://gs://lee-lab_female-adult-nerve-cord_tokyo-storage/alignmentV4/em/rechunked`. Users closer to Japan than the US may find it convenient to use a neuroglancer state that pulls image data from that location instead. Here is the recommended state but with layer 1 pulling image data from Tokyo: [Japan state][japan state].
 
-[minimal state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/6119293177561088
-[maximal state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/6520452988010496
-[recommended state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/4982965090123776
+[minimal state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/6666382471069696
+[maximal state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/6085684974583808
+[recommended state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/5283785522282496
+[japan state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/6408445685137408
