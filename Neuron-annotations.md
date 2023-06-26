@@ -36,6 +36,12 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 - middle soma
 - right soma
 
+### soma segment
+- T1 soma
+- T2 soma
+- T3 soma
+- abdominal soma
+
 ### anterior-posterior projection pattern
 - descending `(axon comes from the brain to the VNC)`
 - ascending `(axon goes from the VNC to the brain)`
