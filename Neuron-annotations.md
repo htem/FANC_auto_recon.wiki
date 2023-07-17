@@ -71,5 +71,9 @@ Specific identities of the wing motor neurons
 Specific identities of the front leg motor neurons
 
 
+## [nerve_bundle_fibers_v0](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/nerve_bundle_fibers_v0)
+Cell types for many sensory neurons
+
+
 ## [neurotransmitter_hemilineage_table](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/neurotransmitter_hemilineage_table)
 Information on the hemilineage identity of neurons, which also reveals their primary fast neurotransmitter.
