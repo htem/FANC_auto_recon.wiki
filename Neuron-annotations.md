@@ -115,6 +115,18 @@ See also [[Home#Publications and public data releases]]
 - Cheong Boone Bennett et al. 2023
 
 
+## [peripheral_nerves](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/peripheral_nerves)
+A collection of points placed in the axons of neurons as they travel through peripheral nerves. The tag indicates the name of the peripheral nerve, including its side (left vs right).
+
+**This table is currently incomplete**, containing annotations only for a subset of the VNC's nerves. This will be completed at some point!
+
+
+## [neck_connective](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/neck_connective)
+A collection of points placed in the neck connective at the plane with y coordinate 75200. The tag indicates which half of the neck connective (usually 'left' or 'right', but 'middle' for a few points) the point is associated with.
+
+This table is complete – if a neuron doesn't have an annotation in this table, you can be quite confident that it in fact does not enter the neck connective. (Of course, there may be a very small number of annotations missing because we're only human. If you notice a point/neuron that isn't annotated but should be, let us know!)
+
+
 ## [wing_motor_neuron_table_v0](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/wing_motor_neuron_table_v0)
 Specific identities of the wing motor neurons
 
