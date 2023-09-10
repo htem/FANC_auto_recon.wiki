@@ -15,53 +15,53 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 - motor neuron
   - leg motor neuron
     - T1 leg motor neuron `(139 neurons)`
-      - A1 bundle `(8 neurons)`
-      - A2 bundle `(4 neurons)`
-      - A3 bundle `(6 neurons)`
-      - A4 bundle `(4 neurons)`
-      - A5 bundle `(2 neurons)`
-      - D1 bundle `(4 neurons)`
-      - D2 bundle `(4 neurons)`
       - L1 bundle `(59 neurons)`
       - L2 bundle `(12 neurons)`
       - L3 bundle `(10 neurons)`
       - L4 bundle `(2 neurons)`
       - L5 bundle `(2 neurons)`
+      - A1 bundle `(8 neurons)`
+      - A2 bundle `(4 neurons)`
+      - A3 bundle `(6 neurons)`
+      - A4 bundle `(4 neurons)`
+      - A5 bundle `(2 neurons)`
       - V1 bundle `(6 neurons)`
       - V2 bundle `(4 neurons)`
       - V3 bundle `(4 neurons)`
       - V4 bundle `(4 neurons)`
       - V5 bundle `(2 neurons)`
       - V6 bundle `(2 neurons)`
+      - D1 bundle `(4 neurons)`
+      - D2 bundle `(4 neurons)`
     - T2 leg motor neuron `(123 neurons)`
-      - A6 bundle `(6 neurons)`
-      - A7 bundle `(1 neurons)`
       - L1 bundle `(56 neurons)`
-      - L10 bundle `(2 neurons)`
-      - L11 bundle `(2 neurons)`
-      - L12 bundle `(2 neurons)`
-      - L13 bundle `(2 neurons)`
       - L6 bundle `(16 neurons)`
       - L7 bundle `(16 neurons)`
       - L8 bundle `(8 neurons)`
       - L9 bundle `(6 neurons)`
+      - L10 bundle `(2 neurons)`
+      - L11 bundle `(2 neurons)`
+      - L12 bundle `(2 neurons)`
+      - L13 bundle `(2 neurons)`
+      - A6 bundle `(6 neurons)`
+      - A7 bundle `(1 neurons)`
       - PDMN bundle `(6 neurons)`
     - T3 leg motor neuron `(124 neurons)`
-      - A11 bundle `(5 neurons)`
-      - A12 bundle `(2 neurons)`
       - L1 bundle `(47 neurons)`
       - L14 bundle `(33 neurons)`
       - L15 bundle `(12 neurons)`
       - L16 bundle `(4 neurons)`
       - L18 bundle `(13 neurons)`
+      - A11 bundle `(5 neurons)`
+      - A12 bundle `(2 neurons)`
       - tbd bundle `(8 neurons)`
   - neck motor neuron `(24 neurons)`
     - C1 bundle `(4 neurons)`
     - D bundle `(20 neurons)`
   - wing motor neuron
-    - A10 bundle `(1 neurons)`
     - A8 bundle `(4 neurons)`
     - A9 bundle `(12 neurons)`
+    - A10 bundle `(1 neurons)`
     - ADMN1 bundle `(24 neurons)`
     - ADMN2 bundle `(4 neurons)`
     - ADMN3 bundle `(2 neurons)`
