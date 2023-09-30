@@ -89,6 +89,7 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 - right soma
 
 ### soma segment
+- brain soma
 - T1 soma
 - T2 soma
 - T3 soma
