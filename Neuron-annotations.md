@@ -8,6 +8,9 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 ### primary class
 - sensory neuron
   - chordotonal neuron
+    - club chordotonal neuron
+    - claw chordotonal neuron
+    - hook chordotonal neuron
   - bristle neuron
   - hair plate neuron
   - campaniform sensillum neuron
