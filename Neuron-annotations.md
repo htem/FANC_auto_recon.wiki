@@ -92,11 +92,11 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 - right soma
 
 ### soma segment
-- brain soma
-- T1 soma
-- T2 soma
-- T3 soma
-- abdominal soma
+- soma in brain
+- soma in T1
+- soma in T2
+- soma in T3
+- soma in abdominal ganglion
 
 ### anterior-posterior projection pattern
 - descending `(axon comes from the brain to the VNC)`
