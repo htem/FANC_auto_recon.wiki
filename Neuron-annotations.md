@@ -115,6 +115,7 @@ See also [[Home#Publications and public data releases]]
 - Lesser Azevedo et al. 2023
 - Cheong Boone Bennett et al. 2023
 - Sapkal et al. 2023
+- Dallmann et al. 2023
 
 
 ## [peripheral_nerves](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/peripheral_nerves)
