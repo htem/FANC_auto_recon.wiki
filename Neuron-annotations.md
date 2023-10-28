@@ -88,7 +88,7 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 
 ### soma side
 - left soma
-- middle soma
+- midline soma
 - right soma
 
 ### soma segment
