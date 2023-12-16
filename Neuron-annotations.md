@@ -26,12 +26,12 @@ The section headers are not ever used as a tag on any specific neuron, but they 
   - abdominal motor neuron
 - efferent non-motor neuron
   - UM neuron
-    - T1 leg UM neuron
-    - T2 leg UM neuron
-    - T3 leg UM neuron
-    - neck UM neuron
-    - wing UM neuron
-    - haltere UM neuron
+    - T1 leg UM neuron `(2 neurons)`
+    - T2 leg UM neuron `(1 neuron)`
+    - T3 leg UM neuron `(2 neurons)`
+    - neck UM neuron `(1 neuron)`
+    - wing UM neuron `(6 neurons)`
+    - haltere UM neuron `(1 neuron)`
     - abdominal UM neuron
 
 ### soma side
