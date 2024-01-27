@@ -35,10 +35,6 @@ If you want to view the latest version of the FANC connectome, but you don't yet
 - Practice proofreading for at least an hour using the sandbox, a for-practice-only version of the FANC automated reconstruction: [Sandbox link](https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/4610429022109696).
 
 ### Proofreading access
-- If you have done work in FlyWire/FAFB prior to November 2022 and so you’ve taken and passed FlyWire’s proofreading test, add your email to [this Slack thread](https://app.slack.com/client/TL2K4CVFD/C01RZP5JH9C/thread/C01RZP5JH9C-1616523441.004400).
-<img width="480" src="https://user-images.githubusercontent.com/23616964/208267059-ea6f4b02-935d-42ec-a4cd-2d7ae8a87bbc.png">
-
-- If you have completed the FlyWire training materials and now need us to administer a proofreading test (because you aren't working in FlyWire or you started in FlyWire November 2022 or later), add your email to [this Slack thread](https://app.slack.com/client/TL2K4CVFD/C01RZP5JH9C/thread/C01RZP5JH9C-1616523720.007000) and a community manager will DM you on Slack to find a time for a ~1 hour Zoom call.
-<img width="480" src="https://user-images.githubusercontent.com/23616964/208267129-12169a47-2d79-4926-b371-3eda85e37bcc.png">
+- Once you've completed the steps above – your name and info are on the FANC contact sheet, your slack display name includes lab name, you read the community guidelines and put a thumbs up on the slack post linked above to indicate you agree to follow them, and you practiced proofreading in the FANC sandbox for at least an hour – please send a message to Jasper Phelps on the FANC Community slack workspace to request proofreading access. You will need to take a proofreading test (doing some proofreading exercises over zoom and getting advice on anything you find challenging) with Jasper or another project leader, unless you took and passed a FlyWire proofreading test before November 2022.
 
 - Once you've completed these steps, a community manager will grant you access. The neuroglancer link for accessing the collaborative proofreading project can be found on the [[Neuroglancer states for proofreading]] page.
