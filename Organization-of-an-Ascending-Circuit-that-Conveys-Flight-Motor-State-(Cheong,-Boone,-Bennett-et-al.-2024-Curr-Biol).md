@@ -5,12 +5,13 @@
 
 
 ## Public data release
-- View the 4 AHNs: link coming soon
-- View the 33 descending neurons that provide input to the ANHs: link coming soon
+View the 4 AHNs and the 31 descending neurons that provide input to the ANHs:
+- [View them in the original EM dataset](https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/5179543583195136)
+- [View them aligned to the JRC2018 Female VNC Template](https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/4990829800194048)
 
 
 ## For FANC community members
-The 37 neurons included in this paper are annotated with "Cheong Boone Bennett et al. 2024" in the `neuron_information` CAVE table.
+The 35 neurons included in this paper are annotated with "Cheong Boone Bennett et al. 2024" in the `neuron_information` CAVE table.
 
 #proofreading-projects posts related to this publication:
 - [AHN project described: April 27th, 2021](https://fanc-reconstruction.slack.com/archives/C01T711UC3C/p1619559830005500)
