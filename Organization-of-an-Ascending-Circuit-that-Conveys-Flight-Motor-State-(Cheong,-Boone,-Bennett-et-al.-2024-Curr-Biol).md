@@ -1,5 +1,7 @@
 "Organization of an Ascending Circuit that Conveys Flight Motor State"
 
+**Han S.J. Cheong\*, Kaitlyn N. Boone\*, Marryn M. Bennett\***, Farzaan Salman, Jacob D. Ralston, Kaleb Hatch, Raven F. Allen, Alec M. Phelps, Andrew P. Cook, Jasper S. Phelps, Mert Erginkaya, Wei-Chung A. Lee, Gwyneth M. Card, Kevin C. Daly, Andrew M. Dacks
+
 - Paper published in _Current Biology_ on February 22, 2024: [standard link](https://www.sciencedirect.com/science/article/pii/S0960982224001131) / [open access link valid until April 12, 2024](https://authors.elsevier.com/c/1ieN-3QW8S6DXh)
 - Preprint posted to bioRxiv on June 9, 2023: [link](https://www.biorxiv.org/content/10.1101/2023.06.07.544074)
 
