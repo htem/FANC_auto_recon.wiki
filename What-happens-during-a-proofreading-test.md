@@ -6,6 +6,7 @@ Currently, these individuals are authorized to give proofreading tests:
 - Leila Elabbady (Tuthill lab)
 - Li Guo and Durafshan Syed (Simpson lab)
 - Philipp Schlegel (Jefferis lab)
+- Laia Serratosa (Aelysia)
 
 ## What happens during a proofreading test
 Before the test, the expert proofreader will find some neurons in the sandbox that would make for good proofreading practice. During the test, they'll send these neurons to the new proofreader, have the new proofreader share their screen, and the new proofreader should talk about what they see and how they would proofread the neuron and why, and then the new proofreader should proceed to proofread the neuron. The expert proofreader will ask questions to make sure the new proofreader understands general neuroanatomy concepts like axon/dendrite/cell body, and will ask the new proofreader to explain their thinking and procedure as they proofread, and will provide corrections and advice to help the new proofreader to help them start down the path toward becoming a skilled/expert proofreader.
