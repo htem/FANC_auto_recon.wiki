@@ -30,9 +30,18 @@ If you want to view the latest version of the FANC connectome, but you don't yet
 
 
 ### Proofreading training
-- Go through the [FlyWire training materials](https://docs.google.com/document/d/1ItdRpMybhx1ebjI41TQZDFIymfruk_GiZu4ztP6f3OM).
-- Here's a handy [Neuroglancer commands cheatsheet](https://docs.google.com/document/d/1tjy6axXvxVcfvrYiBbJsLTSx1Y3rTGI_HcXKETIqyiM/edit).
-- Practice proofreading for at least an hour using the sandbox, a for-practice-only version of the FANC automated reconstruction: [Sandbox link](https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/4610429022109696).
+- Open up the [FANC sandbox](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/5831669833531392), pressing "Login" on the bottom bar if necessary, so that you see a page that looks like this:  
+<img width=720 src="https://github.com/htem/FANC_auto_recon/assets/23616964/4baf144d-c4e6-42fb-8878-24b5ade2d806">
+
+- Read through FlyWire's [Spelunker 101](https://blog.flywire.ai/2024/02/15/banc-proofreading-101-climb-into-spelunker/) blog post to learn how to use this version of neuroglancer.
+- Go through some of the [FlyWire training materials](https://docs.google.com/document/d/1ItdRpMybhx1ebjI41TQZDFIymfruk_GiZu4ztP6f3OM). The sections we recommend focusing on are:
+  - [Glossary of Fly Ultrastructure and Morphology](https://docs.google.com/document/d/1aX-uOV4fVDI_hxOwqhESEfHVpUdigR4gt7Gbxzih7E8/edit)
+  - [Basic Navigation](https://drive.google.com/file/d/1w9ZfU2-skPWa_mCf0CWQeYP_2C7W4cJs/view) (Video - 9:17)
+  - [Annotations](https://drive.google.com/file/d/1PdhPzlIFYyr0B5z1vI3BilUGUBwch_qz/view) (Video - 2:16)
+  - [Proofreading](https://drive.google.com/open?id=1GF4Nh8UPsECMAicaaTOqxxM5u1taO4fW) (Video - 35:33)
+  - [Faster proofreading](https://docs.google.com/document/d/1efIrfVjhLUViDzxu3yskKUZiq8qu_9oTGzN9zNFhV80/edit?usp=sharing)
+  - [To trace, or not to trace? How to know when your cell is finished](https://blog.flywire.ai/2022/05/11/to-trace-or-not-to-trace-how-to-know-when-your-cell-is-finished/)
+- Practice proofreading for at least an hour using the sandbox, a for-practice-only version of the dataset that will never be used for anything other than practice. You can do merge and split operations on random neurons to get comfortable using the tools, then start looking around for segments that actually need proofreading done on them to look like a proper neuron (e.g. segments that don't have a soma, an axon, or dendrites, or there appear to be multiple neurons or glia falsely assigned to the same segment)
 - Read through [[What happens during a proofreading test]]
 
 ### Proofreading access
