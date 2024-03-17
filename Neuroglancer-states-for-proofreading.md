@@ -1,14 +1,18 @@
 Note that only members of the FANC community have access to the proofreadable segmentation. Users without proper permissions will see error messages if they try to use the links on this page.
 
-- **[Recommended state][recommended state]**
-- [Minimal state][minimal state]
-- [Maximal state][maximal state]
+
+## Spelunker (recommended)
+- **[Recommended state][sp recommended state]**
+- [Minimal state][sp minimal state]
+- [Maximal state][sp maximal state]
+
+## Neuromancer (older, not recommended)
+- [Minimal state][nm minimal state]
+- [Maximal state][nm maximal state]
 
 Read the sections below for more information about these states.
 
 ---
-
-Currently only the Seung lab's version of neuroglancer, https://neuromancer-seung-import.appspot.com/, has support for proofreading, so all neuroglancer states for FANC proofreading use that version of the app.
 
 ## Minimal state
 To proofread the FANC segmentation, you need a neuroglancer state that contains at least:
@@ -18,7 +22,7 @@ To proofread the FANC segmentation, you need a neuroglancer state that contains 
 It is also very helpful to have:
 - Region outlines: `precomputed://gs://lee-lab_female-adult-nerve-cord/alignmentV4/volume_meshes`
 
-The [minimal state][minimal state] contains only these 3 layers.
+The [minimal state][sp minimal state] contains only these 3 layers.
 
 
 ## Maximal state
@@ -29,16 +33,18 @@ There are a few other layers that users may find useful:
   - To create our set of verified nuclei, we curated the complete set of nucleus predictions, removing a large number of them. The vast majority of the predictions we removed were false positives, but we probably inadvertently removed some actual nuclei. You can check this layer to see if a nucleus not present in the `verified` layer does in fact have a nucleus prediction associated with it. If so, it's easy for us to add it to the `verified` list.
 - Postsynaptic sites: `precomputed://gs://lee-lab_female-adult-nerve-cord/alignmentV4/synapses/postsynapses_May2021`
 
-The [maximal state][maximal state] contains the 3 layers from the minimal state plus these additional 3.
+The [maximal state][sp maximal state] contains the 3 layers from the minimal state plus these additional 3.
 
 
 ## Recommended state
-It is recommended to have the `nuclei (verified)` layer so you can keep an eye out for cells that have accidentally been omitted from the soma table. The `nuclei (all predictions)` and `postsynaptic sites` layers are not often useful during proofreading, and are not included in the [recommended state][recommended state].
+It is recommended to have the `nuclei (verified)` layer so you can keep an eye out for cells that have accidentally been omitted from the soma table. The `nuclei (all predictions)` and `postsynaptic sites` layers are not often useful during proofreading, and are not included in the [recommended state][sp recommended state].
 
 ## Alternative data locations
-The default FANCv4 image data (`precomputed://gs://lee-lab_female-adult-nerve-cord/alignmentV4/em/rechunked`) is stored on servers in the US. A lower resolution copy of the image data (a copy that excludes the two highest resolution layers, mip0 and mip1) is stored in Tokyo, at `precomputed://gs://lee-lab_female-adult-nerve-cord_tokyo-storage/alignmentV4/em/rechunked`. Users closer to Japan than the US may find it convenient to use a neuroglancer state that pulls image data from that location instead. Here is the recommended state but with layer 1 pulling image data from Tokyo: [Japan state][japan state].
+The default FANCv4 image data (`precomputed://gs://lee-lab_female-adult-nerve-cord/alignmentV4/em/rechunked`) is stored on servers in the US. A lower resolution copy of the image data (a copy that excludes the two highest resolution layers, mip0 and mip1) is stored in Tokyo, at `precomputed://gs://lee-lab_female-adult-nerve-cord_tokyo-storage/alignmentV4/em/rechunked`. Users closer to Japan than the US may find it convenient to use a neuroglancer state that pulls image data from that location instead. Here is the recommended state but with layer 1 pulling image data from Tokyo: [Japan state][sp japan state].
 
-[minimal state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/6666382471069696
-[maximal state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/6085684974583808
-[recommended state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/5283785522282496
-[japan state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/6408445685137408
+[sp minimal state]: https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/4846169857458176
+[sp maximal state]: https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/5909175135633408
+[sp recommended state]: https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/6151008839270400
+[sp japan state]: https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/4525861162188800
+[nm minimal state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/6666382471069696
+[nm maximal state]: https://neuromancer-seung-import.appspot.com/?json_url=https://global.daf-apis.com/nglstate/api/v1/6085684974583808
