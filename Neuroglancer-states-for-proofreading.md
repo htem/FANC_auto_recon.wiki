@@ -1,12 +1,17 @@
 Note that only members of the FANC community have access to the proofreadable segmentation. Users without proper permissions will see error messages if they try to use the links on this page.
 
-
-## Spelunker (recommended)
+## States using Spelunker (recommended)
+http://spelunker.cave-explorer.org is an up-to-date version of neuroglancer, and we recommend everyone starts using it as of March 2024.
 - **[Recommended state][sp recommended state]**
 - [Minimal state][sp minimal state]
 - [Maximal state][sp maximal state]
 
-## Neuromancer (older, not recommended)
+If you're new to spelunker, check out FlyWire's nice ["Spelunker 101" blog post](https://blog.flywire.ai/2024/02/15/banc-proofreading-101-climb-into-spelunker/). Here's the most important part, telling you the updated buttons to use to do proofreading:  
+<img width=400 src=https://blog.pyr.ai/wp-content/uploads/2023/12/important-keyboard-shortcuts.png>
+
+
+### States using Neuromancer (older version, not recommended)
+http://neuromancer-seung-import.appspot.com is an older version of neuroglancer that the FANC community used from March 2021 to March 2024. The main reason we stopped using this is that it's so easy to accidentally do an unintended merge operation – accidentally pressing the `m` key instead of the `,` key puts you two clicks away from disaster!
 - [Minimal state][nm minimal state]
 - [Maximal state][nm maximal state]
 
