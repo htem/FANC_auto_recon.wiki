@@ -24,6 +24,9 @@ The neurons below were exported from FANC on January 17th, 2024 – specifically
 - TODO subset 1
 - etc
 
+#### Front leg retraction during takeoff circuit
+- TODO
+
 ### For FANC community members
 The 199 motor neurons included in this paper are annotated with "Azevedo Lesser Mark Phelps et al. 2022" in the `neuron_information` CAVE table.
 
