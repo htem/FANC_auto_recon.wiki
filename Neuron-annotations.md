@@ -114,7 +114,7 @@ Freeform text annotations indicating a neuron's specific cell type / name / iden
 
 ### publication
 See also [[Home#Publications and public data releases]]
-- Azevedo Lesser Mark Phelps et al. 2022
+- Azevedo Lesser Phelps Mark et al. 2024
 - Lesser Azevedo et al. 2023
 - Cheong Boone Bennett et al. 2023
 - Sapkal et al. 2023
