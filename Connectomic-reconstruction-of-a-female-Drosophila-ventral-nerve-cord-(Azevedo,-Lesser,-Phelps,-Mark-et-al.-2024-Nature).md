@@ -1,11 +1,16 @@
 ### Connectomic reconstruction of a female _Drosophila_ ventral nerve cord
 
-Preprint posted to bioRxiv on December 15, 2022: https://www.biorxiv.org/content/10.1101/2022.12.15.520299 (with title "Tools for comprehensive reconstruction and analysis of Drosophila motor circuits")  
-Accepted at _Nature_, peer reviewed paper forthcoming April/May 2024
+**Anthony Azevedo\*, Ellen Lesser\*, Jasper S. Phelps\*, Brandon Mark\***, Leila Elabbady, Sumiya Kuroda, Anne Sustar, Anthony Moussa, Avinash Kandelwal, Chris J. Dallmann, Sweta Agrawal, Su-Yee J. Lee, Brandon Pratt, Andrew Cook, Kyobi Skutt-Kakaria, Stephan Gerhard, Ran Lu, Nico Kemnitz, Kisuk Lee, Akhilesh Halageri, Manuel Castro, Dodam Ih, Jay Gager, Marwan Tammam, Sven Dorkenwald, Forrest Collman, Casey Schneider-Mizell, Derrick Brittain, Chris S. Jordan, Michael Dickinson, Alexandra Pacureanu, H. Sebastian Seung, Thomas Macrina, **Wei-Chung Allen Lee☨, John C. Tuthill☨**
 
-- This paper reports the automated reconstruction of FANC's neurons, synapses, and nuclei using convolutional neural network-based pipelines. 
-- The motor neurons controlling the front legs and the wings were proofread. The proofread motor neuron reconstructions have been released as part of this manuscript and can be viewed via the links below.
-- The muscle target of each motor neuron was also determined by comparing neuroanatomy between electron microscopy, X-ray microscopy, and light microscopy datasets. Groups of motor neurons controlling the same muscle can be viewed via the links below.
+- Accepted at _Nature_, peer reviewed paper forthcoming April/May 2024
+- Preprint posted to bioRxiv on December 15, 2022: https://www.biorxiv.org/content/10.1101/2022.12.15.520299
+
+
+This paper reports the automated reconstruction of FANC's neurons, synapses, and nuclei using convolutional neural network-based pipelines.
+
+The motor neurons controlling the front legs and the wings were proofread. The proofread motor neuron reconstructions have been released as part of this manuscript and can be viewed via the links below.
+
+The muscle target of each motor neuron was also determined by comparing neuroanatomy between electron microscopy, X-ray microscopy, and light microscopy datasets. Groups of motor neurons controlling the same muscle can be viewed via the links below.
 
 The authors provide a repository containing analysis code at https://github.com/EllenLesser/Azevedo_Lesser_Phelps_Mark_2023
 
