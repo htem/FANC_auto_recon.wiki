@@ -26,7 +26,7 @@ Manual skeleton reconstructions of neurons and synapses performed in CATMAID. Th
 
 ### Automated reconstructions (2022-present)
 Most of the data accompanying each publication below is being deposited into the Google Cloud Storage bucket `gs://lee-lab_female-adult-nerve-cord`. [View the storage bucket in your browser](https://console.cloud.google.com/storage/browser/lee-lab_female-adult-nerve-cord), and click on each link below for more information.
-- [[Azevedo, Lesser, Phelps, Mark et al. 2024 Nature]]
+- [[Connectomic reconstruction of a female Drosophila ventral nerve cord (Azevedo, Lesser, Phelps, Mark et al. 2024 Nature)]]
 - [[Lesser, Azevedo, et al. 2023 bioRxiv]]
 - [[Organization of an Ascending Circuit that Conveys Flight Motor State (Cheong, Boone, Bennett et al. 2024 Curr Biol)]]
 - [[Sapkal et al. 2023 bioRxiv]]
