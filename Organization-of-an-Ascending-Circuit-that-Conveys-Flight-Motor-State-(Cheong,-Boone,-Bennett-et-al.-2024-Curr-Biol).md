@@ -1,4 +1,4 @@
-"Organization of an Ascending Circuit that Conveys Flight Motor State"
+### Organization of an Ascending Circuit that Conveys Flight Motor State
 
 **Han S.J. Cheong\*, Kaitlyn N. Boone\*, Marryn M. Bennett\***, Farzaan Salman, Jacob D. Ralston, Kaleb Hatch, Raven F. Allen, Alec M. Phelps, Andrew P. Cook, Jasper S. Phelps, Mert Erginkaya, Wei-Chung A. Lee, Gwyneth M. Card, Kevin C. Daly, Andrew M. Dacks
 
