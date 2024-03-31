@@ -34,6 +34,18 @@ The section headers are not ever used as a tag on any specific neuron, but they 
     - haltere UM neuron `(1 neuron)`
     - abdominal UM neuron
 
+### fast neurotransmitter
+- cholinergic
+- GABAergic
+- glutamatergic
+
+### other neurotransmitter
+- dopaminergic
+- histaminergic
+- octopaminergic
+- serotonergic
+- tyraminergic
+
 ### soma side
 - left soma
 - midline soma
