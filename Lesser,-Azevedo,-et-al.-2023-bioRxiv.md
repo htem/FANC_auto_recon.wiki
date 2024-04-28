@@ -6,7 +6,7 @@ GitHub repository with this paper's analysis code: https://github.com/tuthill-la
 The neuron reconstructions and connectivity data below were exported from FANC on May 25th, 2023 – specifically [CAVE](https://annotationframeworkclient.readthedocs.io/en/master/) materialization v604, which has a timestamp of 1685002201.254304 (use `datetime.datetime.fromtimestamp(1685002201.254304, datetime.timezone.utc)` in Python).
 
 ### Proofread motor neuron reconstructions
-See [[Azevedo, Lesser, Mark, Phelps, et al. 2022 bioRxiv]]'s public data release section, and see links in the section headers below.
+See [[Connectomic reconstruction of a female Drosophila ventral nerve cord (Azevedo, Lesser, Phelps, Mark et al. 2024 Nature)]]'s public data release section, and see links in the section headers below.
 
 ### Proofread leg premotor neuron reconstructions
 
