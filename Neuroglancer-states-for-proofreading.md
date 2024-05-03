@@ -1,3 +1,7 @@
+### If you want to ignore the details and just get started, open up [ng.fanc.community](http://ng.fanc.community)
+
+---
+
 Note that only members of the FANC community have access to the proofreadable segmentation. Users without proper permissions will see error messages if they try to use the links on this page.
 
 ## States using Spelunker (recommended)
