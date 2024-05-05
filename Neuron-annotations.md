@@ -11,9 +11,13 @@ The section headers are not ever used as a tag on any specific neuron, but they 
     - club chordotonal neuron
     - claw chordotonal neuron
     - hook chordotonal neuron
-  - bristle neuron
+  - bristle mechanosensory neuron
+    - bristle mechanosensory neuron at gustatory sensillum
   - hair plate neuron
   - campaniform sensillum neuron
+  - gustatory neuron
+  - thermosensory neuron
+  - hygrosensory neuron
 - central neuron `(any neuron that stays within the central nervous system, i.e. the brain and/or VNC)`
 - motor neuron
   - leg motor neuron
@@ -23,6 +27,7 @@ The section headers are not ever used as a tag on any specific neuron, but they 
   - neck motor neuron `(24 neurons)`
   - wing motor neuron
   - haltere motor neuron
+  - spiracle motor neuron
   - abdominal motor neuron
 - efferent non-motor neuron
   - UM neuron
@@ -33,6 +38,13 @@ The section headers are not ever used as a tag on any specific neuron, but they 
     - wing UM neuron `(6 neurons)`
     - haltere UM neuron `(1 neuron)`
     - abdominal UM neuron
+- glia
+  - trachea
+  - astrocyte
+  - cortex glia
+  - ensheathing glia
+  - perineural glia
+  - subperineural glia
 
 ### fast neurotransmitter
 - cholinergic
