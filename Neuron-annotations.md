@@ -139,11 +139,13 @@ Freeform text annotations indicating a neuron's specific cell type / name / iden
 ### publication
 See also [[Home#Publications and public data releases]]
 - Azevedo Lesser Phelps Mark et al. 2024
-- Lesser Azevedo et al. 2023
+- Lesser Azevedo et al. 2024
 - Cheong Boone Bennett et al. 2023
 - Sapkal et al. 2023
 - Yang et al. 2023
 - Dallmann et al. 2023
+- Lee et al. 2024
+- Stürner Brooks ... Eichler 2024
 
 
 ## [peripheral_nerves](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/peripheral_nerves)
