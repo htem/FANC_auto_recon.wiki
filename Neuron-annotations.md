@@ -82,6 +82,9 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 - midplane `(all or nearly all branches stay near the VNC's midplane)`
 
 ### motor neuron primary neurite bundle
+<details>
+<summary>Click here to view this section</summary>
+
 - L1 bundle `(59 T1 leg motor neurons + 56 T2 leg motor neurons + 47 T3 leg motor neurons)`
 - L2 bundle `(12 neurons)`
 - L3 bundle `(10 neurons)`
@@ -132,6 +135,8 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 - T3 H1 bundle `(22 neurons)`
 - T3 H2 bundle `(4 neurons)`
 - T3 H3 bundle `(2 neurons)`
+
+</details>
 
 ### neuron identity
 Freeform text annotations indicating a neuron's specific cell type / name / identity
