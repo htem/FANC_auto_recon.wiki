@@ -1,5 +1,4 @@
 Preprint posted to bioRxiv on September 27, 2023: https://www.biorxiv.org/content/10.1101/2023.09.25.559438
-Title: "Neural circuit mechanisms underlying context-specific halting in Drosophila."
 
 ## Public data release
 - Coming soon
