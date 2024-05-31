@@ -2,7 +2,7 @@
 
 **Anthony Azevedo\*, Ellen Lesser\*, Jasper S. Phelps\*, Brandon Mark\***, Leila Elabbady, Sumiya Kuroda, Anne Sustar, Anthony Moussa, Avinash Kandelwal, Chris J. Dallmann, Sweta Agrawal, Su-Yee J. Lee, Brandon Pratt, Andrew Cook, Kyobi Skutt-Kakaria, Stephan Gerhard, Ran Lu, Nico Kemnitz, Kisuk Lee, Akhilesh Halageri, Manuel Castro, Dodam Ih, Jay Gager, Marwan Tammam, Sven Dorkenwald, Forrest Collman, Casey Schneider-Mizell, Derrick Brittain, Chris S. Jordan, Michael Dickinson, Alexandra Pacureanu, H. Sebastian Seung, Thomas Macrina, **Wei-Chung Allen Lee☨, John C. Tuthill☨**
 
-- Accepted at _Nature_, peer reviewed paper forthcoming April/May 2024
+- Accepted at _Nature_, peer reviewed paper forthcoming ~June 2024
 - Preprint posted to bioRxiv on December 15, 2022: https://www.biorxiv.org/content/10.1101/2022.12.15.520299
 
 
