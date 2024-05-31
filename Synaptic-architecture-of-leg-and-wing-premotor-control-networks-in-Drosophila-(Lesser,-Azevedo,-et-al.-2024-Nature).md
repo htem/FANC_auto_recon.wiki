@@ -1,5 +1,4 @@
 Preprint posted to bioRxiv on May 31, 2023: https://www.biorxiv.org/content/10.1101/2023.05.30.542725  
-Title: "Synaptic architecture of leg and wing motor control networks in Drosophila"  
 GitHub repository with this paper's analysis code: https://github.com/tuthill-lab/Lesser_Azevedo_2023
 
 ## Public data releases
@@ -85,6 +84,7 @@ TODO
 [22A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/22A.json) / [3A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/3A.json) / [4B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/4B.json) / [20A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/20A.json) / [1A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/1A.json) / [23B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/23B.json) / [11A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/11A.json) / [18B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/18B.json) / [7B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/7B.json) / [19B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/19B.json) / [12A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/12A.json) / [8B](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/8B.json) / [17A](https://neuromancer-seung-import.appspot.com/?json_url=https://raw.githubusercontent.com/tuthill-lab/Lesser_Azevedo_2023/main/jsons/17A.json)
 
 ## For FANC community members
-[In progress!] The X neurons discussed in this paper are annotated with "Lesser Azevedo et al. 2023" in the `neuron_information` CAVE table.
+The neurons discussed in this paper are annotated with "Lesser Azevedo et al. 2024" in the `neuron_information` CAVE table.
 
 #proofreading-projects posts related to this publication:
+- todo
