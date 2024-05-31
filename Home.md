@@ -21,17 +21,19 @@ Below is a list of publications that include data from FANC. Many of these publi
 
 ### Manual reconstructions (2021-2022)
 Manual skeleton reconstructions of neurons and synapses performed in CATMAID. These are all hosted by Virtual Fly Brain at https://catmaid.virtualflybrain.org/
-- [Phelps, Hildebrand, Graham et al. 2021 Cell](https://www.lee.hms.harvard.edu/phelps-hildebrand-graham-et-al-2021)
-- [Chen et al. 2021 Current Biology](https://www.cell.com/current-biology/fulltext/S0960-9822(21)01275-6)
-- [[Aymanns, Chen, and Ramdya 2022 eLife]]
+- [Reconstruction of motor control circuits in adult Drosophila using automated transmission electron microscopy (Phelps, Hildebrand, Graham et al. 2021 Cell)](https://www.lee.hms.harvard.edu/phelps-hildebrand-graham-et-al-2021)
+- [Functional architecture of neural circuits for leg proprioception in Drosophila (Chen et al. 2021 Current Biology)](https://www.cell.com/current-biology/fulltext/S0960-9822(21)01275-6)
+- [[Descending neuron population dynamics during odor‐evoked and spontaneous limb‐dependent behaviors (Aymanns, Chen, & Ramdya 2022 eLife)]]
 
 ### Automated reconstructions (2022-present)
 Most of the data accompanying each publication below is being deposited into the Google Cloud Storage bucket `gs://lee-lab_female-adult-nerve-cord`. [View the storage bucket in your browser](https://console.cloud.google.com/storage/browser/lee-lab_female-adult-nerve-cord), or click on each paper below for more information.
+
+Listed in chronological order by preprint date, oldest at the top to newest at the bottom:
 - [[Connectomic reconstruction of a female Drosophila ventral nerve cord (Azevedo, Lesser, Phelps, Mark et al. 2024 Nature)]]
 - [[Synaptic architecture of leg and wing premotor control networks in Drosophila (Lesser, Azevedo, et al. 2024 Nature)]]
 - [[Organization of an Ascending Circuit that Conveys Flight Motor State (Cheong, Boone, Bennett et al. 2024 Curr Biol)]]
 - [[Neural circuit mechanisms underlying context‐specific halting in Drosophila (Sapkal et al. 2023 bioRxiv)]]
 - [[Fine‐grained descending control of steering in walking Drosophila (Yang et al. 2023 bioRxiv)]]
-- [Dallmann et al. 2023 bioRxiv](https://www.biorxiv.org/content/10.1101/2023.10.20.563322)
+- [Presynaptic inhibition selectively suppresses leg proprioception in behaving Drosophila (Dallmann et al. 2023 bioRxiv)](https://www.biorxiv.org/content/10.1101/2023.10.20.563322)
 - [Mechanosensory and command contributions to the Drosophila grooming sequence (Yoshikawa et al. 2024 Current Biology)](https://www.cell.com/current-biology/fulltext/S0960-9822(24)00443-3)
 - [Divergent neural circuits for proprioceptive and exteroceptive sensing of the Drosophila leg (Lee et al. 2024 bioRxiv)](https://www.biorxiv.org/content/10.1101/2024.04.23.590808)
