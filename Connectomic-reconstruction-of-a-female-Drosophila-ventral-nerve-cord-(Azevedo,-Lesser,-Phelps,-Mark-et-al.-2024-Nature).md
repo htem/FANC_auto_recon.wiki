@@ -2,8 +2,8 @@
 
 **Anthony Azevedo\*, Ellen Lesser\*, Jasper S. Phelps\*, Brandon Mark\***, Leila Elabbady, Sumiya Kuroda, Anne Sustar, Anthony Moussa, Avinash Kandelwal, Chris J. Dallmann, Sweta Agrawal, Su-Yee J. Lee, Brandon Pratt, Andrew Cook, Kyobi Skutt-Kakaria, Stephan Gerhard, Ran Lu, Nico Kemnitz, Kisuk Lee, Akhilesh Halageri, Manuel Castro, Dodam Ih, Jay Gager, Marwan Tammam, Sven Dorkenwald, Forrest Collman, Casey Schneider-Mizell, Derrick Brittain, Chris S. Jordan, Michael Dickinson, Alexandra Pacureanu, H. Sebastian Seung, Thomas Macrina, **Wei-Chung Allen Lee☨, John C. Tuthill☨**
 
-- Accepted at _Nature_, peer reviewed paper forthcoming ~June 2024
-- Preprint posted to bioRxiv on December 15, 2022: https://www.biorxiv.org/content/10.1101/2022.12.15.520299
+- Published in _Nature_, available online as of June 26, 2024: https://www.nature.com/articles/s41586-024-07389-x
+- Preprint posted to _bioRxiv_ on December 15, 2022: https://www.biorxiv.org/content/10.1101/2022.12.15.520299
 
 
 This paper reports the automated reconstruction of FANC's neurons, synapses, and nuclei using convolutional neural network-based pipelines.
