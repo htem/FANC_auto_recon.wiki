@@ -37,5 +37,5 @@ Listed in chronological order by preprint date, oldest at the top to newest at t
 - [Presynaptic inhibition selectively suppresses leg proprioception in behaving Drosophila (Dallmann et al. 2023 bioRxiv)](https://www.biorxiv.org/content/10.1101/2023.10.20.563322)
 - [Mechanosensory and command contributions to the Drosophila grooming sequence (Yoshikawa et al. 2024 Current Biology)](https://www.cell.com/current-biology/fulltext/S0960-9822(24)00443-3)
 - [Divergent neural circuits for proprioceptive and exteroceptive sensing of the Drosophila leg (Lee et al. 2024 bioRxiv)](https://www.biorxiv.org/content/10.1101/2024.04.23.590808)
-- [Comparative connectomics of the descending and ascending neurons of the Drosophila nervous system: stereotypy and sexual dimorphism (Stürner, Brooks et al. 2024 bioRxiv)](https://www.biorxiv.org/content/10.1101/2024.06.04.596633)
+- [[Comparative connectomics of the descending and ascending neurons of the Drosophila nervous system: stereotypy and sexual dimorphism (Stürner, Brooks et al. 2024 bioRxiv)]]
 - [Inhibitory circuits coordinate leg movements during Drosophila grooming (Syed et al. 2024 bioRxiv)](https://www.biorxiv.org/content/10.1101/2024.06.05.597468)
