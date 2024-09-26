@@ -84,6 +84,40 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 - bilateral `(has synaptic connections on both sides of the VNC's midplane)`
 - midplane `(all or nearly all branches stay near the VNC's midplane)`
 
+### body part innervated
+- innervates antenna
+- innervates neck
+- innervates leg
+  - innervates T1 leg
+    - innervates thorax
+    - innervates thorax-coxa joint
+    - innervates trochanter
+    - innervates femur
+    - innervates femur-tibia joint
+    - innervates tibia
+    - innervates tarsus
+  - innervates T2 leg
+    - innervates thorax
+    - innervates thorax-coxa joint
+    - innervates trochanter
+    - innervates femur
+    - innervates femur-tibia joint
+    - innervates tibia
+    - innervates tarsus
+  - innervates T3 leg
+    - innervates thorax
+    - innervates thorax-coxa joint
+    - innervates trochanter
+    - innervates femur
+    - innervates femur-tibia joint
+    - innervates tibia
+    - innervates tarsus
+- innervates wing
+- innervates haltere
+- innervates spiracle
+- innervates abdomen
+
+
 ### motor neuron primary neurite bundle
 <details>
 <summary>Click here to view this section</summary>
