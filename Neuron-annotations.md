@@ -117,6 +117,33 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 - innervates spiracle
 - innervates abdomen
 
+### muscle innervated
+These muscle names come from [Azevedo, Lesser, Phelps, Mark et al. 2024 _Nature_](Connectomic-reconstruction-of-a-female-Drosophila-ventral-nerve-cord-%28Azevedo%2C-Lesser%2C-Phelps%2C-Mark-et-al.-2024-Nature%29)
+- innervates tergopleural promotor
+- innervates pleural promotor
+- innervates pleural remotor and abductor
+- innervates sternal anterior rotator
+- innervates sternal posterior rotator
+- innervates sternal adductor
+- innervates tergotrochanter extensor
+- innervates sternotrochanter extensor
+- innervates trochanter extensor
+- innervates trochanter flexor
+- innervates accessory trochanter flexor
+- innervates femur reductor
+- innervates tibia extensor
+- innervates tibia flexor
+- innervates accessory tibia flexor
+- innervates tarsus depressor
+- innervates tarsus retro depressor
+- innervates tarsus levator muscle
+- innervates long tendon muscle 2
+- innervates long tendon muscle 1
+- innervates indirect flight muscle
+  - innervates dorsal longitudinal muscle
+  - innervates dorsoventral muscle
+- innervates wing steering muscle
+- innervates wing tension muscle
 
 ### motor neuron primary neurite bundle
 <details>
