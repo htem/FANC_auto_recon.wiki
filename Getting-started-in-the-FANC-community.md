@@ -10,8 +10,11 @@ This page contains information for the community of labs that are collaborating 
 ## Code of Conduct
 - Read the [[Community Code of Conduct]].
 
-## Using CATMAID to manually trace neurons and synapses
+## [Old] Using CATMAID to manually trace neurons and synapses
 Now that the automated reconstructions are available, most community members will want to work only in Neuroglancer (see section below) and so this section is likely to not be relevant to most users.
+
+<details><summary>Click to expand CATMAID section</summary>
+
 ### Training
 - [A few slides explaining the basics of tracing](https://docs.google.com/presentation/d/1VH1-ZJxMLrQs_-_zT0bxYKMb2vi74yyFFyauYV_yR6c/)
 - [Principles of good tracing](https://docs.google.com/document/d/1pMKv6p2eBBYePyGyc0nyIvEjN9kHvHN-1KM5ukHJL00)
@@ -19,6 +22,8 @@ Now that the automated reconstructions are available, most community members wil
 - After going through the material above, ask Wei or Jasper to create a CATMAID account for you.
 - [CATMAID link for accessing the collaborative tracing project](https://radagast.hms.harvard.edu/catmaidvnc/?pid=13&zp=54000&yp=541313&xp=168658&tool=tracingtool&sid0=10&s0=8)
 - [Example CATMAID analysis code on GitHub](https://github.com/htem/GridTape_VNC_paper/tree/main/figures_and_analysis)
+
+</details>
 
 ## Using Neuroglancer to proofread the connectome
 - Be sure you have read the [[Community Code of Conduct]].
