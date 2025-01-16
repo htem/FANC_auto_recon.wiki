@@ -32,8 +32,8 @@ Listed in chronological order by preprint date, oldest at the top to newest at t
 - [[Connectomic reconstruction of a female Drosophila ventral nerve cord (Azevedo, Lesser, Phelps, Mark et al. 2024 Nature)]]
 - [[Synaptic architecture of leg and wing premotor control networks in Drosophila (Lesser, Azevedo, et al. 2024 Nature)]]
 - [[Organization of an Ascending Circuit that Conveys Flight Motor State (Cheong, Boone, Bennett et al. 2024 Curr Biol)]]
-- [[Neural circuit mechanisms underlying context‐specific halting in Drosophila (Sapkal et al. 2023 bioRxiv)]]
-- [[Fine‐grained descending control of steering in walking Drosophila (Yang et al. 2023 bioRxiv)]]
+- [Neural circuit mechanisms underlying context‐specific halting in Drosophila (Sapkal et al. 2024 Nature)](https://www.nature.com/articles/s41586-024-07854-7)
+- [Fine‐grained descending control of steering in walking Drosophila (Yang et al. 2024 Cell)](https://www.sciencedirect.com/science/article/pii/S0092867424009620)
 - [Presynaptic inhibition selectively suppresses leg proprioception in behaving Drosophila (Dallmann et al. 2023 bioRxiv)](https://www.biorxiv.org/content/10.1101/2023.10.20.563322)
 - [Mechanosensory and command contributions to the Drosophila grooming sequence (Yoshikawa et al. 2024 Current Biology)](https://www.cell.com/current-biology/fulltext/S0960-9822(24)00443-3)
 - [Divergent neural circuits for proprioceptive and exteroceptive sensing of the Drosophila leg (Lee et al. 2024 bioRxiv)](https://www.biorxiv.org/content/10.1101/2024.04.23.590808)
