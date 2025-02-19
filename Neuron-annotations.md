@@ -156,6 +156,10 @@ The section headers are not ever used as a tag on any specific neuron, but they 
 - innervates spiracle
 - innervates abdomen
 
+### body side innervated
+- innervates left side of body
+- innervates right side of body
+
 ### muscle innervated
 These muscle names come from [Azevedo, Lesser, Phelps, Mark et al. 2024 _Nature_](Connectomic-reconstruction-of-a-female-Drosophila-ventral-nerve-cord-%28Azevedo%2C-Lesser%2C-Phelps%2C-Mark-et-al.-2024-Nature%29)
 - innervates tergopleural promotor
