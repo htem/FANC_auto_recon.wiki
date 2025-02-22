@@ -287,10 +287,6 @@ Tony Azevedo manages tables with information about leg motor neurons. The main t
 Specific identities of the wing motor neurons
 
 
-## [motor_neuron_table_v7](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/motor_neuron_table_v7)
-Specific identities of the front leg motor neurons
-
-
 ## [nerve_bundle_fibers_v0](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/nerve_bundle_fibers_v0)
 Cell types for many sensory neurons
 
