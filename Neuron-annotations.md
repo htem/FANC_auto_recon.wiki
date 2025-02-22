@@ -275,6 +275,13 @@ A collection of points placed in the neck connective at the plane with y coordin
 
 This table is complete – if a neuron doesn't have an annotation in this table, you can be quite confident that it in fact does not enter the neck connective. (Of course, there may be a very small number of annotations missing because we're only human. If you notice a point/neuron that isn't annotated but should be, let us know!)
 
+## [leg_mn_cell_type_table_v0](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/leg_mn_cell_type_table_v0)
+Tony Azevedo manages tables with information about leg motor neurons. The main table is [leg_mn_cell_type_table_v0](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/leg_mn_cell_type_table_v0). Then there are five reference tables containing additional information:
+- [leg_mn_neuropil_reftable_v0](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/leg_mn_neuropil_reftable_v0)
+- [leg_mn_module_reftable_v0](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/leg_mn_module_reftable_v0)
+- [leg_mn_nerve_reftable_v0](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/leg_mn_nerve_reftable_v0)
+- [leg_mn_segment_reftable_v0](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/leg_mn_segment_reftable_v0)
+- [leg_mn_order_reftable_v2](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/leg_mn_order_reftable_v2)
 
 ## [wing_motor_neuron_table_v0](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/wing_motor_neuron_table_v0)
 Specific identities of the wing motor neurons
