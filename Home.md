@@ -39,3 +39,4 @@ Listed in chronological order by preprint date, oldest at the top to newest at t
 - [Divergent neural circuits for proprioceptive and exteroceptive sensing of the _Drosophila_ leg (Lee et al. 2025 Nat Commun)](https://www.nature.com/articles/s41467-025-59302-3)
 - [[Comparative connectomics of Drosophila descending and ascending neurons (Stürner, Brooks et al. 2025 Nature)]]
 - [Inhibitory circuits coordinate leg movements during _Drosophila_ grooming (Syed et al. 2024 bioRxiv)](https://www.biorxiv.org/content/10.1101/2024.06.05.597468)
+- [Peripheral anatomy and central connectivity of proprioceptive sensory neurons in the Drosophila wing (Lesser et al. 2025 bioRxiv)](https://www.biorxiv.org/content/10.1101/2025.05.29.656810)
