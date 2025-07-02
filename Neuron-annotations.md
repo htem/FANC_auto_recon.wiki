@@ -264,6 +264,7 @@ See also [[Home#Publications and public data releases]]
 - Guo et al. 2024
 - Dhawan et al. 2025
 - Lesser et al. 2025
+- Cachero ... Jefferis Donà 2025
 
 
 ## [peripheral_nerves](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/peripheral_nerves)
