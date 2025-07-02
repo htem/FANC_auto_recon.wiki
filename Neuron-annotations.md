@@ -262,6 +262,8 @@ See also [[Home#Publications and public data releases]]
 - Stürner Brooks ... Eichler 2024
 - Syed et al. 2024
 - Guo et al. 2024
+- Dhawan et al. 2025
+- Lesser et al. 2025
 
 
 ## [peripheral_nerves](https://cave.fanc-fly.com/annotation/views/aligned_volume/fanc_v4/table/peripheral_nerves)
