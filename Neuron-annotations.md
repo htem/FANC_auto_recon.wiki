@@ -152,6 +152,8 @@ The section headers are not ever used as a tag on any specific neuron, but they 
   - innervates scutum
   - innervates scutellum
 - innervates wing
+  - innervates tegula
+  - innervates radius
 - innervates haltere
 - innervates spiracle
 - innervates abdomen
