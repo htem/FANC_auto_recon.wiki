@@ -48,7 +48,7 @@ The section headers are not ever used as a tag on any specific neuron, but they 
   - subperineural glia
 
 ### hemilineage
-0A, 0B, 1A, 1B, 2A, 3A, 3B, 4A, 4B, 5B, 6A, 6B, 7B, 8A, 8B, 9A, 9B, 10B, 11A, 11B, 12A, 12B, 13A, 13B, 14A, 14B, 15B, 16B, 17A, 18B, 19A, 19B, 20A/22A, 21A, 23B, 24A, 24B
+0A, 0B, 1A, 1B, 2A, 3A, 3B, 4A, 4B, 5B, 6A, 6B, 7B, 8A, 8B, 9A, 9B, 10B, 11A, 11B, 12A, 12B, 13A, 13B, 14A, 14B, 15B, 16B, 17A, 18B, 19A, 19B, 20A.22A, 20B.21B.22B, 21A, 23B, 24A, 24B
 
 ### fast neurotransmitter
 - cholinergic
