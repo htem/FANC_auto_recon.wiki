@@ -26,7 +26,10 @@ Manual skeleton reconstructions of neurons and synapses performed in CATMAID. Th
 - [[Descending neuron population dynamics during odor‐evoked and spontaneous limb‐dependent behaviors (Aymanns, Chen, & Ramdya 2022 eLife)]]
 
 ### Automated reconstructions (2022-present)
-Most of the data accompanying each publication below is being deposited into the Google Cloud Storage bucket `gs://lee-lab_female-adult-nerve-cord`. [View the storage bucket in your browser](https://console.cloud.google.com/storage/browser/lee-lab_female-adult-nerve-cord), or click on each paper below for more information.
+Most of the data accompanying each publication below is being deposited into the Google Cloud Storage bucket `gs://lee-lab_female-adult-nerve-cord`.
+- [View the published data bucket in your browser](https://console.cloud.google.com/storage/browser/lee-lab_female-adult-nerve-cord), or click on each paper below for more information.
+- **[View published FANC neurons in neuroglancer](https://ng.fanc.community/published-neurons-viewer)**
+- **[View published FANC neurons aligned to the female VNC atlas in neuroglancer](https://ng.fanc.community/published-neurons-aligned-to-template-viewer)**
 
 Listed in chronological order by preprint date, oldest at the top to newest at the bottom:
 - [[Connectomic reconstruction of a female Drosophila ventral nerve cord (Azevedo, Lesser, Phelps, Mark et al. 2024 Nature)]]
