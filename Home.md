@@ -37,7 +37,7 @@ Click on each paper below for more information about that specific project. List
 - [[Organization of an Ascending Circuit that Conveys Flight Motor State (Cheong, Boone, Bennett et al. 2024 Curr Biol)]]
 - [Neural circuit mechanisms underlying context‐specific halting in _Drosophila_ (Sapkal et al. 2024 Nature)](https://www.nature.com/articles/s41586-024-07854-7)
 - [Fine‐grained descending control of steering in walking _Drosophila_ (Yang et al. 2024 Cell)](https://www.sciencedirect.com/science/article/pii/S0092867424009620)
-- [Presynaptic inhibition selectively suppresses leg proprioception in behaving _Drosophila_ (Dallmann et al. 2023 bioRxiv)](https://www.biorxiv.org/content/10.1101/2023.10.20.563322)
+- [Selective presynaptic inhibition of leg proprioception in behaving _Drosophila_ (Dallmann et al. 2025 Nature)](https://www.nature.com/articles/s41586-025-09554-2)
 - [Mechanosensory and command contributions to the _Drosophila_ grooming sequence (Yoshikawa et al. 2024 Current Biology)](https://www.cell.com/current-biology/fulltext/S0960-9822(24)00443-3)
 - [Divergent neural circuits for proprioceptive and exteroceptive sensing of the _Drosophila_ leg (Lee et al. 2025 Nat Commun)](https://www.nature.com/articles/s41467-025-59302-3)
 - [[Comparative connectomics of Drosophila descending and ascending neurons (Stürner, Brooks et al. 2025 Nature)]]
