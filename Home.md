@@ -34,7 +34,7 @@ Most of the data accompanying each publication below is being deposited into the
 Click on each paper below for more information about that specific project. Listed in chronological order by preprint date, oldest at the top to newest at the bottom:
 - [[Connectomic reconstruction of a female Drosophila ventral nerve cord (Azevedo, Lesser, Phelps, Mark et al. 2024 Nature)]]
 - [[Synaptic architecture of leg and wing premotor control networks in Drosophila (Lesser, Azevedo, et al. 2024 Nature)]]
-- [[Organization of an Ascending Circuit that Conveys Flight Motor State (Cheong, Boone, Bennett et al. 2024 Curr Biol)]]
+- [[Organization of an ascending circuit that conveys flight motor state (Cheong, Boone, Bennett et al. 2024 Curr Biol)]]
 - [Neural circuit mechanisms underlying context‐specific halting in _Drosophila_ (Sapkal et al. 2024 Nature)](https://www.nature.com/articles/s41586-024-07854-7)
 - [Fine‐grained descending control of steering in walking _Drosophila_ (Yang et al. 2024 Cell)](https://www.sciencedirect.com/science/article/pii/S0092867424009620)
 - [Selective presynaptic inhibition of leg proprioception in behaving _Drosophila_ (Dallmann et al. 2025 Nature)](https://www.nature.com/articles/s41586-025-09554-2)
@@ -42,4 +42,5 @@ Click on each paper below for more information about that specific project. List
 - [Divergent neural circuits for proprioceptive and exteroceptive sensing of the _Drosophila_ leg (Lee et al. 2025 Nat Commun)](https://www.nature.com/articles/s41467-025-59302-3)
 - [[Comparative connectomics of Drosophila descending and ascending neurons (Stürner, Brooks et al. 2025 Nature)]]
 - [Inhibitory circuits coordinate leg movements during _Drosophila_ grooming (Syed et al. 2024 bioRxiv)](https://www.biorxiv.org/content/10.1101/2024.06.05.597468)
+- [Neural connectivity of a computational map for fly flight control (Dhawan et al. 2025 bioRxiv)](https://www.biorxiv.org/content/10.1101/2025.05.29.656834)
 - [Peripheral anatomy and central connectivity of proprioceptive sensory neurons in the Drosophila wing (Lesser et al. 2025 bioRxiv)](https://www.biorxiv.org/content/10.1101/2025.05.29.656810)
