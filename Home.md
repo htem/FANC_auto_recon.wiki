@@ -41,7 +41,7 @@ Click on each paper below for more information about that specific project. List
 - [Mechanosensory and command contributions to the _Drosophila_ grooming sequence (Yoshikawa et al. 2024 Current Biology)](https://www.cell.com/current-biology/fulltext/S0960-9822(24)00443-3)
 - [Divergent neural circuits for proprioceptive and exteroceptive sensing of the _Drosophila_ leg (Lee et al. 2025 Nat Commun)](https://www.nature.com/articles/s41467-025-59302-3)
 - [[Comparative connectomics of Drosophila descending and ascending neurons (Stürner, Brooks et al. 2025 Nature)]]
-- [Inhibitory circuits coordinate leg movements during _Drosophila_ grooming (Syed et al. 2024 bioRxiv)](https://www.biorxiv.org/content/10.1101/2024.06.05.597468)
+- [Inhibitory circuits control leg movements during _Drosophila_ grooming (Syed et al. 2025 eLife)](https://elifesciences.org/reviewed-preprints/106446)
 - [Neural connectivity of a computational map for fly flight control (Dhawan et al. 2025 bioRxiv)](https://www.biorxiv.org/content/10.1101/2025.05.29.656834)
 - [Peripheral anatomy and central connectivity of proprioceptive sensory neurons in the Drosophila wing (Lesser et al. 2025 bioRxiv)](https://www.biorxiv.org/content/10.1101/2025.05.29.656810)
 - [Connectome simulations identify a central pattern generator circuit for fly walking (Pugliese et al. 2025)](https://www.biorxiv.org/content/10.1101/2025.09.12.675944)
