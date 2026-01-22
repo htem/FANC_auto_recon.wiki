@@ -43,5 +43,6 @@ Click on each paper below for more information about that specific project. List
 - [[Comparative connectomics of Drosophila descending and ascending neurons (Stürner, Brooks et al. 2025 Nature)]]
 - [Inhibitory circuits control leg movements during _Drosophila_ grooming (Syed et al. 2025 eLife)](https://elifesciences.org/reviewed-preprints/106446)
 - [Neural connectivity of a computational map for fly flight control (Dhawan et al. 2025 bioRxiv)](https://www.biorxiv.org/content/10.1101/2025.05.29.656834)
-- [Peripheral anatomy and central connectivity of proprioceptive sensory neurons in the Drosophila wing (Lesser et al. 2025 bioRxiv)](https://www.biorxiv.org/content/10.1101/2025.05.29.656810)
-- [Connectome simulations identify a central pattern generator circuit for fly walking (Pugliese et al. 2025)](https://www.biorxiv.org/content/10.1101/2025.09.12.675944)
+- [Peripheral anatomy and central connectivity of proprioceptive sensory neurons in the Drosophila wing (Lesser et al. 2025 eLife)](https://elifesciences.org/reviewed-preprints/107867)
+- [Connectome simulations identify a central pattern generator circuit for fly walking (Pugliese et al. 2025 bioRxiv)](https://www.biorxiv.org/content/10.1101/2025.09.12.675944)
+- [Ascending nociceptive pathways drive rapid escape and sustained avoidance in adult Drosophila (Jones et al. 2025 bioRxiv)](https://www.biorxiv.org/content/10.1101/2025.10.28.684868)
