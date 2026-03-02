@@ -47,3 +47,4 @@ Click on each paper below for more information about that specific project. List
 - [Peripheral anatomy and central connectivity of proprioceptive sensory neurons in the Drosophila wing (Lesser et al. 2025 eLife)](https://elifesciences.org/reviewed-preprints/107867)
 - [Connectome simulations identify a central pattern generator circuit for fly walking (Pugliese et al. 2025 bioRxiv)](https://www.biorxiv.org/content/10.1101/2025.09.12.675944)
 - [Ascending nociceptive pathways drive rapid escape and sustained avoidance in adult Drosophila (Jones et al. 2025 bioRxiv)](https://www.biorxiv.org/content/10.1101/2025.10.28.684868)
+- [Segmentally repeated ventral nerve cord circuits drive different leg rubbing behaviors in Drosophila grooming (Guo et al. 2026 iScience)](https://www.cell.com/iscience/fulltext/S2589-0042(26)00277-4)
