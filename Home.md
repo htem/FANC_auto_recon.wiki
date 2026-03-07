@@ -48,3 +48,4 @@ Click on each paper below for more information about that specific project. List
 - [Connectome simulations identify a central pattern generator circuit for fly walking (Pugliese et al. 2025 bioRxiv)](https://www.biorxiv.org/content/10.1101/2025.09.12.675944)
 - [Ascending nociceptive pathways drive rapid escape and sustained avoidance in adult Drosophila (Jones et al. 2025 bioRxiv)](https://www.biorxiv.org/content/10.1101/2025.10.28.684868)
 - [Segmentally repeated ventral nerve cord circuits drive different leg rubbing behaviors in Drosophila grooming (Guo et al. 2026 iScience)](https://www.cell.com/iscience/fulltext/S2589-0042(26)00277-4)
+- [A central somatotopic map of the fly leg supports spatially targeted grooming (Elabbady et al. 2026 bioRxiv)](https://www.biorxiv.org/content/10.64898/2026.02.27.708590)
